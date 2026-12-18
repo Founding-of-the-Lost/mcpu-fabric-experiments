@@ -1,0 +1,47 @@
+{
+  "status": "PREPROGRAM_PASS",
+  "timing": {
+    "engine.clk": {
+      "achieved": 58.24,
+      "constraint": 50.0
+    }
+  },
+  "unsafe_mutations_detected": 6,
+  "bitstream_sha256": "b7e3d9e2985d2c87d5bcf908ba3d1c621f8fa6373b73fd16131a4e308e7cd57e",
+  "host_sha256": "8543da5a3ca30dd339c69d00882b107dd63ea3a498fff257601ee5bdc1099c40",
+  "client_sha256": "741a1dfadc5875b859582fdf3088994bd132e483fb85da28f0b7662271322d18",
+  "host_source_sha256": {
+    "host\\examples\\lossless.rs": "6cf227d631816e002c7d1746cc1dfc9e3da58361870075a976e970b8c8edfa3b",
+    "host\\src\\bench.rs": "8aed20c3c6f7142e6cc5ca53a705d60e8b5ae7c55aea4146142ee787d729de3b",
+    "host\\src\\lib.rs": "e2ebd279058836c2e7cf39fc7d71b1255bd0038a9d354e59884820183c058212",
+    "host\\src\\main.rs": "362e4d90a2d67f508a66c5e89eba29db020ff33bf8f1e3d6c0e6333cf0f83834",
+    "host\\src\\model.rs": "e19bd3096022a8c7dee09c653855dc0cfb47c23d6db56e3e887bfc5c8e882c5c",
+    "host\\src\\serial.rs": "213653391fc4fa7abda3e1e7b99540df2b98f0b03a047f0062d7e0ab395b50ea"
+  },
+  "fixture_sha256": {
+    "backpressure-resume.mcpu.txt": "01233c21556d0099e4fac558e83a045908beaed8c37c47933449b75b0f5dd393",
+    "benchmark-fixtures.txt": "9b4e14e672956665aa4596399ebf63b037c053fc2fe2c6771e0dc763a393b4e1",
+    "bounded-benchmark.txt": "3a5bcee1d5da58411295aa2cf0eb7339ed621c93b61f0eba82cab5d5ae30da58",
+    "feedback-lossless-fast.mcpu.txt": "01a1a1793137d4015f37a80a4edd25304f422bf1c12b42229cdc955435bbfe44",
+    "feedback-lossless-legacy.mcpu.txt": "1b06fb2ddd33ec5df2dab96db88184cd6cc4d2933e3f7763712dca6811393df9",
+    "feedback-timer.mcpu.txt": "33129218139367b5c79e900e9965629c2a6e615a3c9c0f4b10514bdc8a157fc1",
+    "fixtures.txt": "c913a16d5384ec813610185f1e49bf2fbe41f5919c81703db0865da7ba036844",
+    "legacy-fixtures.txt": "40c6fd3a46ca9da2673f3f5471a3a006b11513819305a06723dc116c306b13c8",
+    "max-ticks.mcpu.txt": "0dd6116344517ad636d6c6e9123cca9c857c075b57b212f2cc43bf2458bdd3e1",
+    "memory-preparation.mcpu.txt": "b4c080a9474ab1c0d253eb725c7ab9535f89d24be941191c63c63f69d455a30f",
+    "prefetch-memory.mcpu.txt": "32637ac220977804a2cd43d2992f9c15262de496bff628da41b8bfeb8944fb16",
+    "prefetch-stop-safety.mcpu.txt": "8968dba41b5102552f59c99e1ee323079410bafedba083f2fc89d537e81a12b4",
+    "prefetch-stress.mcpu.txt": "3487a77649e16019753128d41e796606bffe4399177d674b7cf3ffddceef1f02",
+    "routing-sweep.mcpu.txt": "c14626a338bb5299dd8147580cbaf45e6ff7d61220f74987e1e4b4ec7e752925",
+    "sensor-filter.mcpu.txt": "7fdd248a0a837267105adbe39cba09b10daee11489127ba9a656d72982f3d997",
+    "speed-safety.mcpu.txt": "e3f88e95d83c3072925155ad8fa3b66b02cc9af72988e66eaeaeed925b98a55a",
+    "transport.txt": "3bc2368abce3d9b173bc9519df3d0aa51a0402d6189e7980365d66296f0f0af4"
+  },
+  "prefetch_mutations_detected": 6,
+  "rtl_sha256": {
+    "bank_top.v": "96a4ea38d9ea3dbbc4aa4be683b489eb4492027a367869a942116f999bbe92be",
+    "fabric_engine.v": "e2beb72a855c220006139a764452e40da629c997ed7f65ded54598fe04eb0307",
+    "mcpu_uart.v": "d6aa413a5716a286811127d61269ae12adfe166b500a5003150834c7eddad096"
+  },
+  "scope": "Simulation/timing/source binding only; physical measurements recorded separately"
+}

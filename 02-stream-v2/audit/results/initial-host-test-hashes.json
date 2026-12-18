@@ -1,0 +1,14 @@
+[
+    {
+        "Hash":  "178153A7A0EC311C86A02B8D084CBDA870C595FEE4A9769EE4B4FCF8A738B929",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\host\\src\\main.rs"
+    },
+    {
+        "Hash":  "818A83A583F07E5437657E7CEDB82230F0E1C635A96B35F036D805F1ACFC40B7",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\artifacts\\mcpu-hardware-check.exe"
+    },
+    {
+        "Hash":  "DB6A30B403B5C58F540C85A578306D72AAE7E7A5307C86E10AFDF41E6C8E4319",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\tb_stream.sv"
+    }
+]

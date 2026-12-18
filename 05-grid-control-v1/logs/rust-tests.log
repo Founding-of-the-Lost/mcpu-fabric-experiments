@@ -1,0 +1,21 @@
+﻿cargo.exe :    Compiling mcpu-grid-check v0.1.0 (C:\Users\user\AppData\Local\Temp\mcpu-grid-v1\host)
+At line:2 char:1391
++ ... TEXITCODE}; & 'C:\Users\user\.cargo\bin\cargo.exe' +1.78.0-x86_64-pc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (   Compiling mc...u-grid-v1\host):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    Finished `release` profile [optimized] target(s) in 0.74s
+     Running unittests src\main.rs 
+(Users\user\AppData\Local\Temp\mcpu-grid-v1\host\target\release\deps\mcpu_grid_check-62970437ddc76e92.exe)
+
+running 6 tests
+test model::tests::input_generator_wraps_and_preserves_unselected ... ok
+test protocol::tests::crc_known ... ok
+test protocol::tests::packet_crc ... ok
+test model::tests::maximum_bounds_fit ... ok
+test model::tests::incremental_matches_region_first_oracle ... ok
+test bench::tests::optimized_snapshot_and_events_match_full_reference ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

@@ -1,0 +1,2 @@
+FATAL: /opt/mcpu-context-v8-candidate11/tests/tb_counter_transition.sv:15: metadata alignment eval=0/0 skip=0/1
+       Time: 82470000  Scope: tb_counter_transition

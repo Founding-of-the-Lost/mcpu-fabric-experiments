@@ -1,0 +1,20 @@
+{
+  "seed": 1729,
+  "training_rows": 3823,
+  "test_rows": 1797,
+  "training_iterations": 141,
+  "float_test_correct": 1724,
+  "integer_test_correct": 1722,
+  "activation_shift": 5,
+  "acc1_abs_bound": 30053,
+  "acc2_abs_bound": 320224,
+  "frames": 2705,
+  "python": "3.14.4",
+  "numpy": "2.5.4",
+  "sklearn": "1.9.1",
+  "data_sha256": {
+    "optdigits.zip": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+    "optdigits.tra": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd",
+    "optdigits.tes": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8"
+  }
+}

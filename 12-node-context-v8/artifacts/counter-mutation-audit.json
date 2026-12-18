@@ -1,0 +1,12 @@
+[
+  {
+    "name": "missing_skip_metadata",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "misaligned_skip_metadata",
+    "detected": true,
+    "returncode": 1
+  }
+]

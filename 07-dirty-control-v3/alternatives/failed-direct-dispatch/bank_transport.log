@@ -1,0 +1,16 @@
+TRANSPORT_PASS seq=0 op=0 status=3
+TRANSPORT_PASS seq=1 op=1 status=0
+TRANSPORT_PASS seq=2 op=2 status=0
+TRANSPORT_PASS seq=3 op=6 status=0
+TRANSPORT_PASS seq=4 op=6 status=1
+TRANSPORT_PASS seq=5 op=0 status=0
+TRANSPORT_PASS seq=6 op=6 status=4
+TRANSPORT_PASS seq=7 op=0 status=0
+TRANSPORT_PASS seq=8 op=255 status=2
+TRANSPORT_PASS seq=9 op=0 status=0
+TRANSPORT_PASS seq=10 op=6 status=0
+TRANSPORT_PASS seq=11 op=2 status=0
+TRANSPORT_PASS seq=12 op=9 status=0
+TRANSPORT_PASS seq=13 op=9 status=0
+ALL_BANK_TRANSPORT_PASS transactions=14
+tb_bank_transport.sv:40: $finish called at 15828260000 (1ps)

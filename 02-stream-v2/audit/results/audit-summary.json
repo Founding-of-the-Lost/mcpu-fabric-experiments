@@ -1,0 +1,44 @@
+{
+    "date":  "2026-10-26",
+    "bitstream_unchanged":  true,
+    "bitstream_sha256":  "fc0f3a16b712f5b2652bb6bc072ed48f02a43ab1a1175d9d8376a9761489298f",
+    "extended_physical_requests":  6006,
+    "extended_physical_input_values":  803200,
+    "extended_physical_seconds":  428.383232,
+    "including_previous_suite_and_grid_requests":  7138,
+    "including_previous_suite_and_grid_input_values":  1086816,
+    "rtl_simulators":  [
+                           "Icarus Verilog",
+                           "Vivado XSim 2025.2"
+                       ],
+    "formal_scope":  "Full actual 8-lane x32-address x32-bit comparison-bank RTL, arbitrary inputs/masks/reset/backpressure, synchronous two-state semantics; protocol wrapper and physical silicon excluded",
+    "formal_base":  "PASS steps0..2",
+    "formal_induction":  "PASS temporal induction at step2",
+    "formal_reachable_covers":  5,
+    "formal_mutations_detected":  5,
+    "host_unit_tests":  11,
+    "random_decoder_cases":  10000,
+    "structured_valid_decoder_cases":  10000,
+    "max_response_prefix_cases":  1130,
+    "response_single_bit_cases":  9040,
+    "uart_rx_valid_frames":  3073,
+    "uart_tx_frames":  256,
+    "uart_test_peer_dividers":  [
+                                    425,
+                                    434,
+                                    443
+                                ],
+    "host_clippy_exit_code":  0,
+    "host_unit_exit_code":  0,
+    "material_limits":  [
+                            "Finite physical tests, not lifetime reliability",
+                            "No analog metastability/voltage/temperature corner proof",
+                            "No full protocol formal proof",
+                            "No energy/current measurement",
+                            "No maximum GPIO/storage scalability test",
+                            "No end-to-end speedup over CPU demonstrated",
+                            "Toy CPU consumer, not SLAM or GPU application benchmark"
+                        ],
+    "post_hardening_replay_passed":  true,
+    "parser_hardening":  "Reject impossible zero-record successful reply at decoder boundary; whole-transaction check already rejected it"
+}

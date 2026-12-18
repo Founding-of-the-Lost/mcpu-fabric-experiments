@@ -1,0 +1,27 @@
+TICK_CLOCK_PASS command=291 ticks=1 clocks=9
+TICK_CLOCK_PASS command=293 ticks=3 clocks=21
+TICK_CLOCK_PASS command=345 ticks=1 clocks=9
+TICK_CLOCK_PASS command=348 ticks=2 clocks=15
+TICK_CLOCK_PASS command=359 ticks=3 clocks=21
+TICK_CLOCK_PASS command=365 ticks=3 clocks=21
+TICK_CLOCK_PASS command=370 ticks=3 clocks=21
+TICK_CLOCK_PASS command=377 ticks=3 clocks=21
+TICK_CLOCK_PASS command=384 ticks=3 clocks=21
+TICK_CLOCK_PASS command=391 ticks=3 clocks=21
+TICK_CLOCK_PASS command=410 ticks=12 clocks=75
+TICK_CLOCK_PASS command=489 ticks=4096 clocks=24579
+TICK_CLOCK_PASS command=556 ticks=4096 clocks=24579
+TICK_CLOCK_PASS command=591 ticks=64 clocks=387
+TICK_CLOCK_PASS command=626 ticks=64 clocks=387
+TICK_CLOCK_PASS command=661 ticks=64 clocks=387
+TICK_CLOCK_PASS command=696 ticks=64 clocks=387
+TICK_CLOCK_PASS command=717 ticks=16 clocks=99
+TICK_CLOCK_PASS command=718 ticks=0 clocks=3
+TICK_CLOCK_PASS command=735 ticks=16 clocks=99
+TICK_CLOCK_PASS command=752 ticks=4 clocks=27
+TICK_CLOCK_PASS command=758 ticks=3 clocks=21
+TICK_CLOCK_PASS command=761 ticks=3 clocks=21
+DIFF command=768 op=7 byte=24 actual=53 expected=54
+DIFF command=768 op=7 byte=32 actual=05 expected=04
+FATAL: /opt/mcpu-node-v5-final/tests/tb_nodes.sv:20: mismatch fields=2
+       Time: 1542420000  Scope: tb_nodes

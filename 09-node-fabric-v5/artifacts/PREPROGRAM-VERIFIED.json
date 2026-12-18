@@ -1,0 +1,21 @@
+{
+  "status": "PREPROGRAM_PASS",
+  "engine_transactions": 1596,
+  "fixtures": 1598,
+  "tick_clock_assertions_per_simulator": 91,
+  "timing": {
+    "engine.clk": {
+      "achieved": 50.75,
+      "constraint": 50.0
+    }
+  },
+  "bitstream_sha256": "b80e6de8dc25536535a039ba725c634b5a29a99bede0b9c2b88c076556bc6975",
+  "host_sha256": "4f3d95db1d5e205cbde16a11d2265024dd6356ecdf100da5d3df7e0b439fd812",
+  "client_example_sha256": "47957cc797a4afa8af9f915c3cec249fc19f2d3e64fc6aeb584cc39ce28ca3aa",
+  "source_sha256": {
+    "bank_top.v": "a6dd58547c8055d14d0139ecd255d7ebb3878edf02856ab879e0e24cb45b713c",
+    "fabric_engine.v": "c56d2be3effd85222d7db7efe106bf53b845a138814302af8cc633ad37b40633",
+    "mcpu_uart.v": "d6aa413a5716a286811127d61269ae12adfe166b500a5003150834c7eddad096"
+  },
+  "scope": "Finite simulation/toolchain evidence. Physical results recorded separately. No FPGA power measurement."
+}

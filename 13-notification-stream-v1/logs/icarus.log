@@ -1,0 +1,2 @@
+ALL_NOTIFICATION_FIFO_PASS cycles=102081 accepted=58243 delivered=58044
+tests/tb_notification.sv:22: $finish called at 2041631000 (1ps)

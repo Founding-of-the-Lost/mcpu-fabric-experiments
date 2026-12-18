@@ -1,0 +1,4 @@
+RAM_FULL_PATTERN_PASS phase=0 words=65536
+RAM_FULL_PATTERN_PASS phase=1 words=65536
+ALL_GRID_RAM_PASS writes=131073 reads=131074
+tests/tb_grid_ram.sv:17: $finish called at 5242971000 (1ps)

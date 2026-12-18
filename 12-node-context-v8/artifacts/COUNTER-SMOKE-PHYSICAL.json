@@ -1,0 +1,9 @@
+{
+  "scope": "Physical counter-transition regression, finite80cases with160RUNs; not full acceptance",
+  "packets": 1281,
+  "runs": 160,
+  "crc_and_request_identity_verified": true,
+  "raw_sha256": "ff26822b706abfdbb2c863c2d2c6b7a9a376ac6bde0a662761a02fa1f7906deb",
+  "bitstream_sha256": "4e6f30bc4d99197d231fc1b78d8afa2c5a25b0feae33d018a9e608731873e44f",
+  "utc": "2026-10-28T19:40:53.094632+00:00"
+}

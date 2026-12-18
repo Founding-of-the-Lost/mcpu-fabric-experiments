@@ -1,0 +1,17 @@
+[
+  {
+    "name": "copy_bit_error",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "missing_config_invalidation",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "corrupted_output_mask",
+    "detected": true,
+    "returncode": 1
+  }
+]

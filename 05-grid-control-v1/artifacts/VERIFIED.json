@@ -1,0 +1,31 @@
+{
+    "date":  "2026-10-26",
+    "physical_campaign":  "logs/physical-raw.jsonl",
+    "requests":  1478,
+    "autonomous_runs":  108,
+    "normal_runs":  107,
+    "expected_fault_runs":  1,
+    "frames":  547,
+    "observations":  19565622,
+    "rtl_fixtures_per_simulator":  334,
+    "simulators":  [
+                       "Icarus Verilog",
+                       "Vivado XSim"
+                   ],
+    "transport_transactions":  13,
+    "ram_writes":  131073,
+    "ram_reads":  131074,
+    "rust_tests":  6,
+    "format_check":  "pass",
+    "strict_clippy":  "pass",
+    "rtl_xdc_hash_binding":  "pass",
+    "host_source_stage_binding":  "pass",
+    "bitstream_sha256":  "a5179361ab3c0033b35dc140abdc831cb0eeae7c19a9ceb69dfb1713b14c2d00",
+    "volatile_only":  true,
+    "route_estimate_mhz":  51.21,
+    "constraint_mhz":  50,
+    "clock_calibrated":  false,
+    "cpu_faster_cases":  24,
+    "matched_cases":  24,
+    "scope":  "Finite physical/simulation tests; separate component timings; no energy or end-to-end acceleration claim"
+}

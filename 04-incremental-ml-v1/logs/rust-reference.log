@@ -1,0 +1,5 @@
+﻿heldout-independent: frames=1797, correct_labeled=1722, baseline=Counts { mac1: 1879552, mac2: 439150, cache_hits: 0 }, incremental=Counts { mac1: 2170432, mac2: 493050, cache_hits: 0 }, exact_all_states=true
+identical-repeat: frames=128, correct_labeled=128, baseline=Counts { mac1: 1120, mac2: 230, cache_hits: 127 }, incremental=Counts { mac1: 1120, mac2: 230, cache_hits: 127 }, exact_all_states=true
+single-pixel-changes: frames=256, correct_labeled=0, baseline=Counts { mac1: 414560, mac2: 61050, cache_hits: 0 }, incremental=Counts { mac1: 9120, mac2: 52440, cache_hits: 0 }, exact_all_states=true
+progressive-drawing: frames=520, correct_labeled=0, baseline=Counts { mac1: 133600, mac2: 56760, cache_hits: 258 }, incremental=Counts { mac1: 15232, mac2: 54210, cache_hits: 258 }, exact_all_states=true
+extreme-transitions: frames=4, correct_labeled=0, baseline=Counts { mac1: 4096, mac2: 860, cache_hits: 0 }, incremental=Counts { mac1: 6144, mac2: 950, cache_hits: 0 }, exact_all_states=true

@@ -1,0 +1,15 @@
+TICK_CLOCK_PASS command=3 ticks=18 clocks=75
+TICK_CLOCK_PASS command=8 ticks=32 clocks=100
+TICK_CLOCK_PASS command=13 ticks=16 clocks=67
+TICK_CLOCK_PASS command=30 ticks=16 clocks=67
+TICK_CLOCK_PASS command=47 ticks=16 clocks=67
+TICK_CLOCK_PASS command=64 ticks=16 clocks=67
+TICK_CLOCK_PASS command=86 ticks=32 clocks=104
+TICK_CLOCK_PASS command=96 ticks=100 clocks=13
+TICK_CLOCK_PASS command=100 ticks=10 clocks=9
+TICK_CLOCK_PASS command=101 ticks=8 clocks=51
+TICK_CLOCK_PASS command=102 ticks=10 clocks=13
+TICK_CLOCK_PASS command=106 ticks=100 clocks=13
+TICK_CLOCK_PASS command=110 ticks=100 clocks=13
+ALL_SAFETY_PASS commands=113
+tests/tb_safety.sv:26: $finish called at 267380000 (1ps)

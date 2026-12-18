@@ -1,0 +1,8 @@
+{
+  "verified_utc": "2026-10-28T19:38:49.594239+00:00",
+  "files_verified": 331,
+  "backup": "\\\\<NAS>\\share\\FPGA\\backups\\before-context-v8-20261027-205048\\node-prefetch-v7",
+  "original": "\\\\<NAS>\\share\\FPGA\\node-prefetch-v7",
+  "all_files_identical": true,
+  "bitstream_sha256": "b7e3d9e2985d2c87d5bcf908ba3d1c621f8fa6373b73fd16131a4e308e7cd57e"
+}

@@ -1,0 +1,2 @@
+ALL_PREFETCH_DIFFERENTIAL_PASS commands=4312 runs=18 reads=569 fast=2346 baseline=3484
+/opt/mcpu-c11-check-cache/4887abd2a3362a679c528a62dc2e442305111f26bbad26f6e04f8b574206b094/tests/tb_prefetch.sv:33: $finish called at 1088980000 (1ps)

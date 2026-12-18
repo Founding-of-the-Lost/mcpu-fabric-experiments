@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 3,
+    "returncode": 0,
+    "seconds": 279.828841124,
+    "clocks": {
+      "engine.clk": {
+        "achieved": 49.04,
+        "constraint": 50.0
+      }
+    },
+    "scope": "Placement estimate only; no routing or programming"
+  },
+  {
+    "seed": 5,
+    "returncode": 0,
+    "seconds": 305.768162581,
+    "clocks": {
+      "engine.clk": {
+        "achieved": 48.74,
+        "constraint": 50.0
+      }
+    },
+    "scope": "Placement estimate only; no routing or programming"
+  }
+]

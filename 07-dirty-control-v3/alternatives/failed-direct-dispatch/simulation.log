@@ -1,0 +1,2 @@
+ALL_BANK_FIXTURES_PASS commands=614 engine=613
+tb_bank.sv:26: $finish called at 77687340000 (1ps)

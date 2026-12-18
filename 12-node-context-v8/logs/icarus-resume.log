@@ -1,0 +1,9 @@
+TICK_CLOCK_PASS command=205 ticks=16 clocks=69
+TICK_CLOCK_PASS command=222 ticks=16 clocks=67
+TICK_CLOCK_PASS command=239 ticks=16 clocks=67
+TICK_CLOCK_PASS command=256 ticks=16 clocks=67
+TICK_CLOCK_PASS command=273 ticks=16 clocks=67
+TICK_CLOCK_PASS command=290 ticks=16 clocks=67
+TICK_CLOCK_PASS command=307 ticks=4 clocks=19
+ALL_RESUME_PASS commands=316
+/opt/mcpu-c11-check-cache/e08b3616be8a4a2ec1b49fca0180258cc8d6f287edfe72ce34f8af61c1bccb9d/tests/tb_resume.sv:26: $finish called at 119220000 (1ps)

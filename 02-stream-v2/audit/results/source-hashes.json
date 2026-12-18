@@ -1,0 +1,38 @@
+[
+    {
+        "Hash":  "3AE7B8460E38C00BA32140478196195EBBCB730062FFF00FB86F10068C5B7874",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\host\\src\\main.rs"
+    },
+    {
+        "Hash":  "A4206E34DCC7E7EF43BF330036A8CDDD71EDFB91C4E2F435F2F1C520D39D31DB",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\host\\src\\audit.rs"
+    },
+    {
+        "Hash":  "09496BC8C9C8A5F90E75D0C9E53BE80B5BB264A86FE3A3ABB964718EEBB517B2",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\artifacts\\mcpu-hardware-check.exe"
+    },
+    {
+        "Hash":  "D78357584ED39A4BF09112205D8B81AE1D791CD8EDD234B90DC482154E3461D4",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\audit\\formal\\bank_formal.v"
+    },
+    {
+        "Hash":  "5127540C3AB9462AF3B10F6BE91DECF386CE7B74A6B09CE5D96B30B71FE5E70E",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\audit\\tb_uart_timing.sv"
+    },
+    {
+        "Hash":  "A7007389037620C35C4C18145E5775E8930693BAB4DBFDF83B74E099D96C9190",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\mcpu_bank.v"
+    },
+    {
+        "Hash":  "D6AA413A5716A286811127D61269AE12ADFE166B500A5003150834C7EDDAD096",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\mcpu_uart.v"
+    },
+    {
+        "Hash":  "3ABBDFB193880BB970A99B38EA64DB5037F6CFA40E170656E2DD0E239B892F32",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\mcpu_stream_top.v"
+    },
+    {
+        "Hash":  "FC0F3A16B712F5B2652BB6BC072ED48F02A43AB1A1175D9D8376A9761489298F",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\stream-v2\\artifacts\\mcpu_stream.bit"
+    }
+]

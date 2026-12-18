@@ -1,0 +1,2 @@
+ALL_PREFETCH_DIFFERENTIAL_PASS commands=4312 runs=18 reads=569 fast=2346 baseline=3484
+tests/tb_prefetch.sv:33: $finish called at 1088980000 (1ps)

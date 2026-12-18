@@ -1,0 +1,700 @@
+use mcpu_node_fabric::model;
+#[cfg(windows)]
+use mcpu_node_fabric::serial;
+use model::*;
+#[cfg(windows)]
+use std::io::Read;
+use std::{
+    fs::File,
+    io::{BufWriter, Write},
+    time::Instant,
+};
+fn hex(p: &[u8]) -> String {
+    const H: &[u8; 16] = b"0123456789abcdef";
+    let mut s = String::with_capacity(p.len() * 2);
+    for &b in p {
+        s.push(H[(b >> 4) as usize] as char);
+        s.push(H[(b & 15) as usize] as char);
+    }
+    s
+}
+fn number(s: &str) -> u64 {
+    if let Some(v) = s.strip_prefix("0x") {
+        u64::from_str_radix(v, 16).expect("hex integer")
+    } else {
+        s.parse().expect("integer")
+    }
+}
+struct Harness {
+    model: Model,
+    count: usize,
+    legacy: bool,
+    fixtures: Option<BufWriter<File>>,
+    raw: Option<BufWriter<File>>,
+    #[cfg(windows)]
+    port: Option<File>,
+}
+impl Harness {
+    fn send_packet(&mut self, p: [u8; 24]) {
+        let expected = self.model.apply(&p);
+        let start = Instant::now();
+        #[cfg(windows)]
+        if let Some(port) = &mut self.port {
+            port.write_all(&p).unwrap();
+            port.flush().unwrap();
+            let mut q = [0; 160];
+            port.read_exact(&mut q).unwrap();
+            if let Some(raw) = &mut self.raw {
+                writeln!(
+                    raw,
+                    "{{\"request\":\"{}\",\"response\":\"{}\",\"wall_seconds\":{:.9}}}",
+                    hex(&p),
+                    hex(&q),
+                    start.elapsed().as_secs_f64()
+                )
+                .unwrap();
+                raw.flush().unwrap();
+            }
+            if q != expected {
+                for i in 0..160 {
+                    if q[i] != expected[i] {
+                        eprintln!(
+                            "DIFF command={} byte={} actual={} expected={}",
+                            self.count, i, q[i], expected[i]
+                        );
+                    }
+                }
+                panic!("physical mismatch");
+            }
+        }
+        let _ = start;
+        if let Some(f) = &mut self.fixtures {
+            writeln!(f, "{} {}", hex(&p), hex(&expected)).unwrap();
+        }
+        if p[3] == 8 && expected[6] == 0 {
+            let reply = mcpu_node_fabric::Reply::parse(expected, p[4], p[3]).unwrap();
+            println!(
+                "PREPARED_FRAME epoch={} generation={} values={:?}",
+                reply.frame_epoch(),
+                reply.frame_generation(),
+                reply.entries().collect::<Vec<_>>()
+            );
+        }
+        self.count += 1;
+    }
+    fn command(&mut self, op: u8, flags: u8, args: [u8; 16]) {
+        let flags = if op == 7 && self.legacy {
+            flags | 16
+        } else {
+            flags
+        };
+        self.send_packet(request(op, flags, args, self.count as u8));
+    }
+    fn reset(&mut self) {
+        self.command(1, 0, [0; 16]);
+    }
+    fn node(&mut self, i: u8, n: Node) {
+        let mut a = [0; 16];
+        a[..5].copy_from_slice(&[i, n.op, n.a, n.b, n.flags]);
+        put(&mut a, 5, n.mask as u64, 4);
+        put(&mut a, 9, n.imm as u64, 4);
+        self.command(2, 0, a);
+    }
+    fn window(&mut self, bank: u8, row: u16) {
+        let mut a = [0; 16];
+        a[0] = bank;
+        put(&mut a, 1, row as u64, 2);
+        self.command(3, 0, a);
+    }
+    fn memory(&mut self, bank: u8, row: u16, value: u16) {
+        let mut a = [0; 16];
+        a[0] = bank;
+        put(&mut a, 1, row as u64, 2);
+        put(&mut a, 3, value as u64, 2);
+        self.command(5, 0, a);
+        a[3] = 0;
+        a[4] = 0;
+        self.command(6, 0, a);
+    }
+    fn commit(&mut self) {
+        self.command(4, 0, [0; 16]);
+    }
+    fn tick(&mut self, n: u16, flags: u8, step: u16, seed: u32, shift: u8) {
+        self.tick_at(n, flags, step, seed, shift, 0);
+    }
+    fn tick_at(&mut self, n: u16, flags: u8, step: u16, seed: u32, shift: u8, cursor: u16) {
+        let mut a = [0; 16];
+        put(&mut a, 0, n as u64, 2);
+        put(&mut a, 2, step as u64, 2);
+        put(&mut a, 4, seed as u64, 4);
+        a[8] = shift;
+        put(&mut a, 9, cursor as u64, 2);
+        self.command(7, flags, a);
+    }
+    fn complete_tick(&mut self, n: u16, flags: u8, step: u16, seed: u32, shift: u8) {
+        let mut left = n;
+        let mut cursor = 0;
+        if flags & 2 == 0 && self.model.queue.len() == 16 {
+            self.drain();
+        }
+        while left > 0 {
+            let before = self.model.ticks;
+            self.tick_at(left, flags, step, seed, shift, cursor);
+            let progressed = self.model.ticks - before;
+            assert!(
+                progressed > 0 && progressed <= left as u64,
+                "run made no progress"
+            );
+            left -= progressed as u16;
+            cursor = self.model.cursor;
+            if left > 0 {
+                self.drain();
+            }
+        }
+    }
+    fn drain(&mut self) {
+        while !self.model.queue.is_empty() {
+            self.command(8, 0, [0; 16]);
+        }
+    }
+    fn read_nodes(&mut self) {
+        for i in 0..16 {
+            let mut a = [0; 16];
+            a[0] = i;
+            self.command(9, 0, a);
+        }
+    }
+    fn transport_campaign(&mut self) {
+        self.reset();
+        self.command(0, 0, [0; 16]);
+        self.memory(31, 2047, 65535);
+        self.node(
+            0,
+            Node {
+                op: 1,
+                a: 31,
+                b: 48,
+                flags: 3,
+                mask: u32::MAX,
+                imm: 0,
+            },
+        );
+        self.window(31, 2047);
+        self.commit();
+        self.tick(2, 0, 0, 0, 0);
+        self.drain();
+        self.read_nodes();
+        self.command(8, 0, [0; 16]);
+        self.command(99, 0, [0; 16]);
+        let mut p = request(0, 0, [0; 16], self.count as u8);
+        p[23] ^= 1;
+        self.send_packet(p);
+        let mut p = request(0, 0, [0; 16], self.count as u8);
+        p[2] = 7;
+        let c = crc(&p[2..22]);
+        put(&mut p, 22, c as u64, 2);
+        self.send_packet(p);
+        self.reset();
+        self.command(0, 0, [0; 16]);
+    }
+    fn benchmark_campaign(&mut self, cap: u16) {
+        for mut c in model::bench::cases() {
+            c.count = c.count.min(cap);
+            for legacy in [false, true] {
+                self.legacy = legacy;
+                self.reset();
+                for &(bank, row, value) in &c.writes {
+                    self.memory(bank, row, value);
+                }
+                for (i, n) in c.nodes.iter().copied().enumerate() {
+                    self.node(i as u8, n);
+                }
+                self.commit();
+                self.tick(c.count, 2, c.step, 0, 0);
+                self.tick(c.count, 2, c.step, 0, 0);
+                for repeat in 0..3 {
+                    println!("BENCH_RUN {{\"name\":\"{}\",\"ticks\":{},\"legacy\":{},\"repeat\":{},\"command\":{}}}",c.name,c.count,legacy,repeat,self.count);
+                    self.tick(c.count, 2, c.step, 0, 0);
+                    self.read_nodes();
+                }
+            }
+        }
+        self.legacy = false;
+        self.reset();
+        self.command(0, 0, [0; 16]);
+    }
+    fn campaign(&mut self) {
+        self.reset();
+        self.command(0, 0, [0; 16]);
+        self.command(8, 0, [0; 16]);
+        // All memory banks, boundary/window wraps and direct physical writes/readbacks.
+        for bank in 0..32 {
+            for row in [0, 1, 2047, (bank * 61) % 2048] {
+                self.memory(bank as u8, row as u16, (bank * 1901 + row) as u16);
+            }
+        }
+        for i in 0..16 {
+            self.node(
+                i,
+                Node {
+                    op: 1,
+                    a: i,
+                    b: 48,
+                    flags: 3,
+                    mask: u32::MAX,
+                    imm: 0,
+                },
+            );
+            self.window(i, 2047);
+        }
+        self.tick(1, 0, 0, 0, 0); // Staged graph is not active yet.
+        self.commit();
+        self.tick(3, 0, 1, 0, 0);
+        self.drain();
+        self.read_nodes();
+        for i in 0..16 {
+            self.node(
+                i,
+                Node {
+                    op: 1,
+                    a: i + 16,
+                    b: 48,
+                    flags: 3,
+                    mask: 0xff,
+                    imm: 0,
+                },
+            );
+            self.window(i + 16, (i as u16 + 16) * 61);
+        }
+        self.tick(1, 0, 0, 0, 0);
+        self.drain();
+        self.commit();
+        self.tick(2, 0, 0, 0, 0);
+        self.drain();
+        // Sensor changes, a threshold and a delayed Boolean combination.
+        self.reset();
+        for (i, n) in [
+            Node {
+                op: 1,
+                a: 0,
+                b: 48,
+                flags: 3,
+                mask: 255,
+                imm: 0,
+            },
+            Node {
+                op: 9,
+                a: 1,
+                b: 48,
+                flags: 3,
+                mask: u32::MAX,
+                imm: 50,
+            },
+            Node {
+                op: 2,
+                a: 32,
+                b: 33,
+                flags: 3,
+                mask: 1,
+                imm: 0,
+            },
+        ]
+        .into_iter()
+        .enumerate()
+        {
+            self.node(i as u8, n);
+        }
+        self.commit();
+        for (a, b) in [(1, 10), (257, 10), (257, 70), (0, 70), (1, 70), (1, 70)] {
+            self.memory(0, 0, a);
+            self.memory(1, 0, b);
+            self.tick(3, 0, 0, 0, 0);
+            self.drain();
+        }
+        // Every operator, feedback, epoch dependencies, masks and timer behavior.
+        self.reset();
+        for i in 0..16 {
+            let op = i % 15 + 1;
+            self.node(
+                i,
+                Node {
+                    op,
+                    a: if i % 3 == 0 { 32 + (i + 15) % 16 } else { 49 },
+                    b: 48,
+                    flags: if op == 15 { 15 } else { 11 },
+                    mask: if i == 11 { 0 } else { u32::MAX },
+                    imm: i as u32 + 3,
+                },
+            );
+        }
+        self.commit();
+        self.tick(12, 0, 0, 0, 0);
+        self.drain();
+        self.read_nodes();
+        // Same graph/data under relevance and full-recompute diagnostic controls.
+        for mode in [2, 3] {
+            self.reset();
+            for i in 0..16 {
+                self.memory(i, 0, i as u16 + 1);
+                self.node(
+                    i,
+                    Node {
+                        op: i % 14 + 1,
+                        a: i,
+                        b: 48,
+                        flags: 3,
+                        mask: 65535,
+                        imm: 17,
+                    },
+                );
+            }
+            self.commit();
+            self.tick(4096, mode, 0, 0, 0);
+            self.read_nodes();
+        }
+        // Sparse and dense autonomous sources; each result still checked by oracle.
+        for mode in [4, 5, 8, 9] {
+            self.reset();
+            for i in 0..16 {
+                self.node(
+                    i,
+                    Node {
+                        op: 7,
+                        a: i,
+                        b: 48,
+                        flags: 3,
+                        mask: 65535,
+                        imm: 200,
+                    },
+                );
+            }
+            self.commit();
+            self.tick(64, mode | 2, 0, 1234, 2);
+            self.read_nodes();
+        }
+        // Full queue must stop exactly at a tick boundary, preserving all queued frames.
+        self.reset();
+        self.node(
+            0,
+            Node {
+                op: 15,
+                a: 48,
+                b: 48,
+                flags: 7,
+                mask: u32::MAX,
+                imm: 31,
+            },
+        );
+        self.node(
+            1,
+            Node {
+                op: 8,
+                a: 32,
+                b: 48,
+                flags: 3,
+                mask: u32::MAX,
+                imm: 0,
+            },
+        );
+        self.commit();
+        self.tick(100, 0, 0, 0, 0);
+        self.tick(1, 0, 0, 0, 0);
+        self.drain();
+        self.tick(20, 0, 0, 0, 0);
+        self.drain();
+        self.tick(4, 0, 0, 0, 0);
+        self.drain();
+        self.command(8, 0, [0; 16]);
+        // Config commits preserve old queued generations; new dependencies must re-evaluate.
+        self.tick(3, 0, 0, 0, 0);
+        self.node(
+            0,
+            Node {
+                op: 1,
+                a: 48,
+                b: 48,
+                flags: 11,
+                mask: u32::MAX,
+                imm: 99,
+            },
+        );
+        self.commit();
+        self.tick(3, 0, 0, 0, 0);
+        self.drain();
+        // Deterministic mixed configuration/memory tests.
+        let mut rng = 0x7139bcd1u32;
+        for k in 0..160 {
+            rng ^= rng << 13;
+            rng ^= rng >> 17;
+            rng ^= rng << 5;
+            let i = (rng & 15) as u8;
+            match k % 5 {
+                0 => self.node(
+                    i,
+                    Node {
+                        op: (rng % 14 + 1) as u8,
+                        a: ((rng >> 8) % 50) as u8,
+                        b: ((rng >> 16) % 50) as u8,
+                        flags: 3,
+                        mask: rng,
+                        imm: rng.rotate_left(7),
+                    },
+                ),
+                1 => {
+                    self.commit();
+                    self.tick(2, 0, 0, 0, 0);
+                    self.drain();
+                }
+                2 => self.memory(
+                    (rng & 31) as u8,
+                    ((rng >> 5) & 2047) as u16,
+                    (rng >> 16) as u16,
+                ),
+                3 => {
+                    self.window((rng & 31) as u8, ((rng >> 5) & 2047) as u16);
+                    self.commit();
+                }
+                _ => {
+                    self.tick(4, 2, 2047, rng, 0);
+                    self.read_nodes();
+                }
+            }
+        }
+        // Invalid descriptors, source IDs, reserved bits, flags, addresses and packets.
+        for (op, f, a) in [
+            (2, 0, {
+                let mut a = [0; 16];
+                a[1] = 15;
+                a
+            }),
+            (2, 0, {
+                let mut a = [0; 16];
+                a[1] = 1;
+                a[2] = 50;
+                a
+            }),
+            (5, 0, {
+                let mut a = [0; 16];
+                a[0] = 32;
+                a
+            }),
+            (6, 0, {
+                let mut a = [0; 16];
+                a[2] = 8;
+                a
+            }),
+            (7, 12, {
+                let mut a = [0; 16];
+                a[0] = 1;
+                a
+            }),
+            (7, 0, [0; 16]),
+            (0, 1, [0; 16]),
+            (7, 0, {
+                let mut a = [0; 16];
+                a[0] = 1;
+                put(&mut a, 9, 2048, 2);
+                a
+            }),
+            (7, 0, {
+                let mut a = [0; 16];
+                a[0] = 1;
+                a[11] = 1;
+                a
+            }),
+            (7, 32, {
+                let mut a = [0; 16];
+                a[0] = 1;
+                a
+            }),
+            (99, 0, [0; 16]),
+        ] {
+            self.command(op, f, a);
+        }
+        let mut p = request(0, 0, [0; 16], self.count as u8);
+        p[23] ^= 1;
+        self.send_packet(p);
+        let mut p = request(0, 0, [0; 16], self.count as u8);
+        p[2] = 7;
+        let c = crc(&p[2..22]);
+        put(&mut p, 22, c as u64, 2);
+        self.send_packet(p);
+        self.reset();
+        self.command(0, 0, [0; 16]);
+    }
+    fn script(&mut self, path: &str) {
+        for (line_no, line) in std::fs::read_to_string(path).unwrap().lines().enumerate() {
+            let line = line.split('#').next().unwrap().trim();
+            if line.is_empty() {
+                continue;
+            }
+            let t: Vec<_> = line.split_whitespace().collect();
+            let v: Vec<_> = t[1..].iter().map(|s| number(s)).collect();
+            match (t[0], v.as_slice()) {
+                ("readmemory", [bank, row]) => {
+                    assert!(*bank < 32 && *row < 2048);
+                    let mut a = [0; 16];
+                    a[0] = *bank as u8;
+                    put(&mut a, 1, *row, 2);
+                    self.command(6, 0, a);
+                }
+                ("runpart", [n, f, step, seed, shift, cursor]) => {
+                    assert!(
+                        *n > 0
+                            && *n <= 65535
+                            && *f < 32
+                            && *step < 2048
+                            && *seed <= u32::MAX as u64
+                            && *shift < 16
+                            && *cursor < 2048
+                    );
+                    self.tick_at(
+                        *n as u16,
+                        *f as u8,
+                        *step as u16,
+                        *seed as u32,
+                        *shift as u8,
+                        *cursor as u16,
+                    );
+                }
+                ("readnode", [i]) => {
+                    assert!(*i < 16);
+                    let mut a = [0; 16];
+                    a[0] = *i as u8;
+                    self.command(9, 0, a);
+                }
+                ("reset", []) => self.reset(),
+                ("commit", []) => self.commit(),
+                ("query", []) => self.command(0, 0, [0; 16]),
+                ("drain", []) => self.drain(),
+                ("node", [i, op, a, b, f, m, k]) => {
+                    assert!(
+                        *i < 16
+                            && *op <= 15
+                            && *a <= 49
+                            && *b <= 49
+                            && *f < 32
+                            && *m <= u32::MAX as u64
+                            && *k <= u32::MAX as u64
+                    );
+                    self.node(
+                        *i as u8,
+                        Node {
+                            op: *op as u8,
+                            a: *a as u8,
+                            b: *b as u8,
+                            flags: *f as u8,
+                            mask: *m as u32,
+                            imm: *k as u32,
+                        },
+                    );
+                }
+                ("window", [b, r]) => {
+                    assert!(*b < 32 && *r < 2048);
+                    self.window(*b as u8, *r as u16);
+                }
+                ("memory", [b, r, v]) => {
+                    assert!(*b < 32 && *r < 2048 && *v <= 65535);
+                    self.memory(*b as u8, *r as u16, *v as u16);
+                }
+                ("tick", [n, f, step, seed, shift]) => {
+                    assert!(
+                        *n > 0
+                            && *n <= 65535
+                            && *f < 32
+                            && *step < 2048
+                            && *seed <= u32::MAX as u64
+                            && *shift < 16
+                    );
+                    self.complete_tick(
+                        *n as u16,
+                        *f as u8,
+                        *step as u16,
+                        *seed as u32,
+                        *shift as u8,
+                    );
+                }
+                _ => panic!("invalid script line {}", line_no + 1),
+            }
+        }
+    }
+}
+fn main() {
+    let a: Vec<_> = std::env::args().collect();
+    let mode = a
+        .get(1)
+        .expect("--fixtures FILE | --hardware COM5 RAW | --run SCRIPT COM5 RAW");
+    let mut h = Harness {
+        model: Model::default(),
+        count: 0,
+        legacy: false,
+        fixtures: None,
+        raw: None,
+        #[cfg(windows)]
+        port: None,
+    };
+    match mode.as_str() {
+        "--bench-fixtures" | "--bounded-bench-fixtures" => {
+            h.fixtures = Some(BufWriter::new(File::create(&a[2]).unwrap()));
+            h.benchmark_campaign(if mode == "--bounded-bench-fixtures" {
+                2048
+            } else {
+                u16::MAX
+            });
+            println!("BENCH_FIXTURES_PASS commands={}", h.count);
+            return;
+        }
+        #[cfg(windows)]
+        "--bench-hardware" => {
+            h.port = Some(serial::open(&a[2]).unwrap());
+            h.raw = Some(BufWriter::new(File::create(&a[3]).unwrap()));
+            h.benchmark_campaign(u16::MAX);
+            println!("BENCH_PHYSICAL_PASS commands={}", h.count);
+            return;
+        }
+        "--bench-export" => {
+            model::bench::export(&a[2]);
+            return;
+        }
+        "--cpu-bench" => {
+            model::bench::run(&a[2]);
+            return;
+        }
+        "--script-fixtures" => {
+            h.fixtures = Some(BufWriter::new(File::create(&a[3]).unwrap()));
+            h.reset();
+            h.script(&a[2]);
+            println!("SCRIPT_FIXTURES_PASS commands={}", h.count);
+            return;
+        }
+        "--transport-fixtures" => {
+            h.fixtures = Some(BufWriter::new(File::create(&a[2]).unwrap()));
+            h.transport_campaign();
+            println!("TRANSPORT_FIXTURES_PASS commands={}", h.count);
+            return;
+        }
+        "--legacy-fixtures" => {
+            h.legacy = true;
+            h.fixtures = Some(BufWriter::new(File::create(&a[2]).unwrap()));
+        }
+        "--fixtures" => h.fixtures = Some(BufWriter::new(File::create(&a[2]).unwrap())),
+        #[cfg(windows)]
+        "--hardware" | "--legacy-hardware" => {
+            h.legacy = mode == "--legacy-hardware";
+            h.port = Some(serial::open(&a[2]).unwrap());
+            h.raw = Some(BufWriter::new(File::create(&a[3]).unwrap()));
+        }
+        #[cfg(windows)]
+        "--run" => {
+            h.port = Some(serial::open(&a[3]).unwrap());
+            h.raw = Some(BufWriter::new(File::create(&a[4]).unwrap()));
+            h.reset();
+            h.script(&a[2]);
+            println!("SCRIPT_PASS commands={}", h.count);
+            return;
+        }
+        _ => panic!("unknown mode"),
+    }
+    h.campaign();
+    println!("CAMPAIGN_PASS commands={}", h.count);
+}

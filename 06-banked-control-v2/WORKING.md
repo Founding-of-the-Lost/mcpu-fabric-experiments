@@ -1,0 +1,17 @@
+# Banked-control-v2 completed physical experiment
+
+Final image is loaded through VOLATILE JTAG only. No flash writes. End of startup HIGH. Final native CLI query and raw read65535 returned zero checker errors and zero memory/configuration after test cleanup. Prior v1 preserved;101file backup reverified at ../backups/before-banked-v2-20261026-182256.
+
+Bit SHA256 f3beda85d6eaeda7932bbc7f61c9a97b05b3d8ddff79cd4e7dadc61c2b4df9ed. Exact source/XDC/netlist/FASM hashes in artifacts/BUILD-SHA256SUMS; compressed netlist/FASM included. Final route50.93MHz PASS50; clock nominal, not calibrated. Only clock/UART pins. No build/test job remains necessary for this experiment.
+
+32 independent RAM/update lanes share one row schedule, process32 values per THREE clocks, retain per-bank additive statistics, reduce configured overlapping bank unions at barriers. Runtime maps/thresholds/rules and atomic cell writes/raw reads are supported. No arbitrary asynchronous request crossbar, timers,GPIO,DDR,PCIe or packed event wire format.
+
+Physical evidence612requests,56autonomous runs,782frames,43,329,216observations.55normal runs exact reference matches, one deliberate bank-summary fault detected.8rejected commands preserve snapshot state. Primary554requests/52runs and separate58request maximum128-frame campaign/4runs raw bytes retained separately and combined in logs/physical-raw.jsonl. Host compares every640-byte reply including CRC. Independent offline decoder verifiesCRC/echo, counters, repeat pairs and CPU matching.
+
+Both Icarus and Vivado XSim pass553enginecommands from554fixtures (CRC-bad fixture is transport-owned). UART14transactions PASS. All65536words checked in two RAM patterns:131072patternedwrites/131072rawreadchecks, plus65536initial clears. FourRusttests (including complete per-frame CPU grid/statistics/high/event/trace validation), fmt,strictClippy PASS. Finite tests, not exhaustive proof.
+
+RESULTS.md: CPUwins23of24matchedcomponentcases. One nominalFPGA2.462%margin is nearparity, not convincing acceleration. BestmeasuredCPUenvelope includes87candidates:39scalarreduction,39dense-maskfastpath,9packedshared-rowinputs. Eighttrials/candidate>=50ms;noaffinity/frequencylocking. DifferentCPUvariants preserved in alternatives; oldpilot-under-tool-load excluded. Input/reset/checker/UART timing limits explicit. No end-to-end, power or beyond-cache claim.
+
+V1-COMPARISON.md: five equivalent full-grid region snapshot workloads match all512region-recordbytes,trace,logicalpublications,accepted/changedcounts,withzerocheckererrors. v1/v2compute-cycle ratio42.3318262554497x. Only full-gridregioncontracts are compared; other maps/addressedcontracts differ and are excluded. This is a real improvement over our own hardware baseline, not42xCPUacceleration.
+
+Failedtwo-clockr1route48.38MHz was rejected beforeassembly; preserved in alternatives/two-cycle-failed-timing. Finalr2adds candidate/squareoperand pipeline, exact27/43/12localwidths; sourcephase3cycles. Bothsimulatorsrerun andphysicalcountersverified. Routing3201warnings allunusedoutputports; no checks bypassed. OpenXC7used becauseVivadosynthesis/implementationlicense unavailable; VivadoXSim/JTAG remain usable. FinalLinuxbuild /opt/mcpu-banked-v2-r2;Windowsstage TEMP/mcpu-banked-v2. Offlineworkers tools/summarize.py and compare_v1.py reproduce results fromsaveddata only.

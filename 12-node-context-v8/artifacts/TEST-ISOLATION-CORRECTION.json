@@ -1,0 +1,5 @@
+{
+  "scope": "Test orchestration correction; production RTL/testbenches unchanged",
+  "reason": "Generated mode mutant initially landed in positive fixture root and conservatively invalidated some input snapshots. Isolated into mode-mutants; affected positive receipts will be retried.",
+  "positive_tests_may_need_retry": true
+}

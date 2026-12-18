@@ -1,0 +1,4 @@
+flags,ticks,filtered_evaluations,full_evaluations,evaluation_ratio,same_cycles,published_frames
+2,4096,16,65536,4096.0,24576,1
+6,64,272,1024,3.764705882352941,384,17
+10,64,47,1024,21.78723404255319,384,32

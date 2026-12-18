@@ -1,0 +1,5 @@
+TICK_CLOCK_PASS command=291 ticks=1 clocks=9
+TICK_CLOCK_PASS command=293 ticks=3 clocks=21
+DIFF command=294 op=8 byte=45 actual=fe expected=ff
+FATAL: /opt/mcpu-node-v5-final/tests/tb_nodes.sv:20: mismatch fields=1
+       Time: 111100000  Scope: tb_nodes

@@ -1,0 +1,2 @@
+ALL_COUNTER_TRANSITION_PASS cases=112
+/opt/mcpu-c11-check-cache/6cd8ff6bca4d9dbce3d4c3e48873b420d7843fa1fd3946254c12c16320be8096/tests/tb_counter_transition.sv:37: $finish called at 5771740000 (1ps)

@@ -1,0 +1,12 @@
+PASS f=0 n=1797 mode=0 cycles=5178301 mac1=1879552 mac2=439150 hits=0 correct=1722 fingerprint=52557ec3
+PASS f=0 n=1797 mode=1 cycles=5810357 mac1=2170432 mac2=493050 hits=0 correct=1722 fingerprint=52557ec3
+PASS f=1797 n=128 mode=0 cycles=20654 mac1=1120 mac2=230 hits=127 correct=128 fingerprint=00000000
+PASS f=1797 n=128 mode=1 cycles=20622 mac1=1120 mac2=230 hits=127 correct=128 fingerprint=00000000
+PASS f=1925 n=256 mode=0 cycles=1028276 mac1=414560 mac2=61050 hits=0 correct=0 fingerprint=7aae14ce
+PASS f=1925 n=256 mode=1 cycles=191984 mac1=9120 mac2=52440 hits=0 correct=0 fingerprint=7aae14ce
+PASS f=2181 n=520 mode=0 cycles=495444 mac1=133600 mac2=56760 hits=258 correct=0 fingerprint=459e0c22
+PASS f=2181 n=520 mode=1 cycles=245224 mac1=15232 mac2=54210 hits=258 correct=0 fingerprint=459e0c22
+PASS f=2701 n=4 mode=0 cycles=11116 mac1=4096 mac2=860 hits=0 correct=0 fingerprint=00000000
+PASS f=2701 n=4 mode=1 cycles=15264 mac1=6144 mac2=950 hits=0 correct=0 fingerprint=00000000
+ALL_SCENARIOS_PASS
+../tests/tb_ml.sv:24: $finish called at 267391120000 (1ps)

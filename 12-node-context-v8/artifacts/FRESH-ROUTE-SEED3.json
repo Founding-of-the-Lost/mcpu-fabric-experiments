@@ -1,0 +1,23 @@
+{
+  "phase": "FRESH_FLOW_COMPLETE",
+  "scope": "Fresh mapped-netlist pack/place/route; bounded2hours; no programming",
+  "utc": "2026-10-28T18:56:22.829596+00:00",
+  "inputs": {
+    "bank.json": "18db64f4457f6cce7aa5d06215532bcf8aba908f99e63f07e0525a216441d21a",
+    "openxc7.xdc": "ec3868aa4288046bbf5fcaf8c3c86da4be0d53923c229039100ea7be3c182f8e",
+    "rtl/bank_top.v": "e3c083c552608699c2526367bdec26122bafa91e1ebd8fbc5a3c88bc76b0c081",
+    "rtl/fabric_engine.v": "96d51bfbc372d44a036d76aba01041e2b342853e555ddf4abe0eba7a509c375b",
+    "rtl/mcpu_uart.v": "d6aa413a5716a286811127d61269ae12adfe166b500a5003150834c7eddad096"
+  },
+  "returncode": 0,
+  "timed_out": false,
+  "seconds": 1091.461096113,
+  "clocks": {
+    "engine.clk": {
+      "achieved": 49.82,
+      "constraint": 50.0
+    }
+  },
+  "final_timing_pass": false,
+  "route_log_sha256": "ec02637d2eff0d09c5175f58257d45a1b412c26bde82f9489bf8b69ddd765d87"
+}

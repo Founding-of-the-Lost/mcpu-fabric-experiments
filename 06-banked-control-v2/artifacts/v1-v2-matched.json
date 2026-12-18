@@ -1,0 +1,62 @@
+[
+  {
+    "frames": 8,
+    "pattern": 1,
+    "shift": 10,
+    "seed": 4660,
+    "accepted": 524288,
+    "changed": 512,
+    "v1_cycles": 2097288,
+    "v2_cycles": 49544,
+    "cycle_ratio": 42.3318262554497,
+    "region_records_sha256": "e6c7d3a21664d4030a2955dc5b34c3f519dd764a2dc29ddaf8abbe539c99a1a2"
+  },
+  {
+    "frames": 4,
+    "pattern": 1,
+    "shift": 0,
+    "seed": 4660,
+    "accepted": 262144,
+    "changed": 262143,
+    "v1_cycles": 1048644,
+    "v2_cycles": 24772,
+    "cycle_ratio": 42.3318262554497,
+    "region_records_sha256": "6b16b07fb00a038c567124f54fa8a595591bc3a04a077f835c061a8a94c81155"
+  },
+  {
+    "frames": 4,
+    "pattern": 0,
+    "shift": 0,
+    "seed": 4660,
+    "accepted": 262144,
+    "changed": 65535,
+    "v1_cycles": 1048644,
+    "v2_cycles": 24772,
+    "cycle_ratio": 42.3318262554497,
+    "region_records_sha256": "6b16b07fb00a038c567124f54fa8a595591bc3a04a077f835c061a8a94c81155"
+  },
+  {
+    "frames": 4,
+    "pattern": 3,
+    "shift": 0,
+    "seed": 4660,
+    "accepted": 262144,
+    "changed": 0,
+    "v1_cycles": 1048644,
+    "v2_cycles": 24772,
+    "cycle_ratio": 42.3318262554497,
+    "region_records_sha256": "1fc94cfec8237d41996c593b4e7681f4d2ffcd6ecc281a9995c9cf277f3caaa0"
+  },
+  {
+    "frames": 4,
+    "pattern": 2,
+    "shift": 0,
+    "seed": 4660,
+    "accepted": 262144,
+    "changed": 262144,
+    "v1_cycles": 1048644,
+    "v2_cycles": 24772,
+    "cycle_ratio": 42.3318262554497,
+    "region_records_sha256": "1fc94cfec8237d41996c593b4e7681f4d2ffcd6ecc281a9995c9cf277f3caaa0"
+  }
+]

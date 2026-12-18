@@ -1,0 +1,44 @@
+{
+    "date":  "2026-10-26",
+    "evidence":  "Physical Kintex-7 FPGA UART replies parsed and checked by run_uart.ps1",
+    "port":  "COM5",
+    "device":  "USB-SERIAL CH340 VID_1A86 PID_7523",
+    "bitstream_sha256":  "b2b23e593b9dbb16639e1a9f0163ed6629da300779b1853614066d527b9f635b",
+    "shift":  10,
+    "uart_baud":  115200,
+    "clock_hz_nominal":  50000000,
+    "clock_measured":  false,
+    "results":  [
+                    {
+                        "mode":  "Bypass",
+                        "cycles":  65536,
+                        "input_values":  524288,
+                        "forwarded_values":  524288,
+                        "logical_reduction":  1
+                    },
+                    {
+                        "mode":  "Filter",
+                        "cycles":  65536,
+                        "input_values":  524288,
+                        "forwarded_values":  512,
+                        "logical_reduction":  1024
+                    },
+                    {
+                        "mode":  "ZeroMask",
+                        "cycles":  65536,
+                        "input_values":  524288,
+                        "forwarded_values":  256,
+                        "logical_reduction":  2048
+                    }
+                ],
+    "checks":  "Packet magic, protocol version, XOR checksum, mode, shift, cycle/input/output counters matched expected values",
+    "limitations":  [
+                        "Synthetic correlated source",
+                        "Only counters transferred, not application payload",
+                        "No host CPU benchmark",
+                        "No measured energy",
+                        "No external memory or GPIO scaling test",
+                        "Nominal clock frequency not independently measured",
+                        "Startup flash unchanged; volatile configuration only"
+                    ]
+}

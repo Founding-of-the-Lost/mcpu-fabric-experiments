@@ -1,0 +1,15 @@
+TRANSPORT_PASS seq=0 op=0 status=3
+TRANSPORT_PASS seq=1 op=1 status=0
+TRANSPORT_PASS seq=2 op=2 status=0
+TRANSPORT_PASS seq=3 op=4 status=0
+TRANSPORT_PASS seq=4 op=5 status=0
+TRANSPORT_PASS seq=5 op=6 status=0
+TRANSPORT_PASS seq=6 op=6 status=1
+TRANSPORT_PASS seq=7 op=7 status=0
+TRANSPORT_PASS seq=8 op=9 status=0
+TRANSPORT_PASS seq=9 op=6 status=4
+TRANSPORT_PASS seq=10 op=0 status=0
+TRANSPORT_PASS seq=11 op=255 status=2
+TRANSPORT_PASS seq=12 op=0 status=0
+ALL_GRID_TRANSPORT_PASS
+tb_grid_transport.sv:37: $finish called at 27673200000 (1ps)

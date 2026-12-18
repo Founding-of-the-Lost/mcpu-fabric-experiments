@@ -1,0 +1,35 @@
+UART_REPLY_PASS command=0
+UART_REPLY_PASS command=1
+UART_REPLY_PASS command=2
+UART_REPLY_PASS command=3
+UART_REPLY_PASS command=4
+UART_REPLY_PASS command=5
+UART_REPLY_PASS command=6
+UART_REPLY_PASS command=7
+UART_REPLY_PASS command=8
+UART_REPLY_PASS command=9
+UART_REPLY_PASS command=10
+UART_REPLY_PASS command=11
+UART_REPLY_PASS command=12
+UART_REPLY_PASS command=13
+UART_REPLY_PASS command=14
+UART_REPLY_PASS command=15
+UART_REPLY_PASS command=16
+UART_REPLY_PASS command=17
+UART_REPLY_PASS command=18
+UART_REPLY_PASS command=19
+UART_REPLY_PASS command=20
+UART_REPLY_PASS command=21
+UART_REPLY_PASS command=22
+UART_REPLY_PASS command=23
+UART_REPLY_PASS command=24
+UART_REPLY_PASS command=25
+UART_REPLY_PASS command=26
+UART_REPLY_PASS command=27
+UART_REPLY_PASS command=28
+UART_REPLY_PASS command=29
+UART_REPLY_PASS command=30
+UART_REPLY_PASS command=31
+UART_REPLY_PASS command=31
+ALL_NODE_UART_PASS transactions=33 timeout_recovery=1
+/opt/mcpu-c11-check-cache/c1202c5358ee653e1e324571e9fb29295204abc655e010a42ec64c224e79d9dc/tests/tb_transport.sv:28: $finish called at 10199760000 (1ps)

@@ -1,0 +1,34 @@
+[
+    {
+        "Hash":  "97E4EE6ABE9EC23A75F03E8397173F748D3E63B150968AC1DB6C4BD0100FABDE",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\mcpu_bank.v"
+    },
+    {
+        "Hash":  "D6AA413A5716A286811127D61269AE12ADFE166B500A5003150834C7EDDAD096",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\mcpu_uart.v"
+    },
+    {
+        "Hash":  "9388350599B99D788A7E830ACAEF46C74538E2CFD4C9DA7AFFCF35FFF8736318",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\mcpu_onchip_top.v"
+    },
+    {
+        "Hash":  "EC3868AA4288046BBF5FCAF8C3C86DA4BE0D53923C229039100EA7BE3C182F8E",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\openxc7.xdc"
+    },
+    {
+        "Hash":  "C78C92CA909B2BEF8F631955996132739751DC05503F219547AE2951AF998CC9",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\host\\src\\onchip.rs"
+    },
+    {
+        "Hash":  "E124E757DC9FCC0C1C019531508FD4E2FA46627853C6D1701D85E65525846FA6",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\host\\src\\main.rs"
+    },
+    {
+        "Hash":  "19A1F4D631947C272B2AE38289F8483CF2D4D3533DAB2DD4960A2BAF7FB427D6",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\artifacts\\mcpu_onchip.bit"
+    },
+    {
+        "Hash":  "5C0EB09AE01EC40C8B24C99D7FEAE14759A25F448A31FE2D93042A4793C5885A",
+        "Path":  "\\\\<NAS>\\share\\Code\\LargeSoft\\SlicedWhale\\research\\mcpu\\onchip-v3\\artifacts\\mcpu-onchip-check.exe"
+    }
+]

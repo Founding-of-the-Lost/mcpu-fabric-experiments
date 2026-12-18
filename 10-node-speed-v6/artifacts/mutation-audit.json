@@ -1,0 +1,32 @@
+[
+  {
+    "name": "write_without_invalidation",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "ignore_temporal_dependencies",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "assume_all_outputs_stable",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "reuse_synthetic_values_as_memory",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "commit_without_source_invalidation",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "ignore_step_and_cursor_guard",
+    "detected": true,
+    "returncode": 1
+  }
+]

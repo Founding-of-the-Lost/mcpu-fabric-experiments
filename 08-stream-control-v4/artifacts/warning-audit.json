@@ -1,0 +1,10 @@
+{
+  "warnings": 6305,
+  "unclassified": [],
+  "classification": "unused primitive outputs; functional correctness established separately",
+  "ports": [
+    "clk50",
+    "uart_rx",
+    "uart_tx"
+  ]
+}

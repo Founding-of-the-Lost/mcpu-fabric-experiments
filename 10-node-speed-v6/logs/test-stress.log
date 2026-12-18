@@ -1,0 +1,4 @@
+TICK_CLOCK_PASS command=18 ticks=65535 clocks=262143
+TICK_CLOCK_PASS command=245 ticks=65535 clocks=327805
+ALL_NODE_STRESS_PASS commands=263
+tests/tb_stress.sv:26: $finish called at 11946580000 (1ps)

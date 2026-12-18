@@ -1,0 +1,17 @@
+# Verified physical implementation, 2026-10-26
+
+The grid controller is loaded on the XC7K325T through volatile JTAG programming. Startup completed and a subsequent standalone CLI query returned zero checker errors. No configuration flash was written. Previous experiments and papers remain preserved; see ../LATEST-GRID-BACKUP.txt.
+
+Physical campaign: 1,478 recorded requests, 108 autonomous runs, 547 frames, 19,565,622 observations. All 107 normal runs matched the independent Rust reference; the one intentionally corrupted aggregate was detected. All 215 rejected requests preserved the exposed state. These are finite tests, not exhaustive proof of every possible sequence.
+
+Two RTL simulators passed 334 exact snapshot fixtures. The final UART simulation passed 13 transactions with explicit unknown-value rejection. RAM testing covered every address in two patterns (131,073 writes / 131,074 reads). Six Rust unit tests, formatting and strict Clippy passed. Logs and raw request/reply bytes are retained.
+
+RESULTS.md and artifacts/results.json contain the independently decoded physical results. The efficient incremental CPU was faster in all 24 matched component cases: FPGA/CPU time ratios 4.305 to 859.385. These measurements do not establish practical acceleration. FPGA timing excludes initialization, verification and UART; CPU timing excludes allocation, reset, trace construction and correctness checks. Neither is an end-to-end or energy measurement.
+
+Final bitstream SHA256: a5179361ab3c0033b35dc140abdc831cb0eeae7c19a9ceb69dfb1713b14c2d00. Exact RTL/XDC binding: artifacts/RTL-SHA256SUMS. Open-source route estimate 51.21 MHz, 50 MHz constraint passed; actual oscillator frequency was not independently calibrated. Only clock G22 and UART B20/C22 are constrained; no external memory, PCIe or other GPIO interfaces are driven.
+
+Implementation history: distributed RAM placement failed; monolithic BRAM hard-cascade routing failed; an explicit-bank shift serializer was superseded during slow routing. A compact serializer with full-width arithmetic routed at 37.78 MHz and FAILED the 50 MHz gate, so it was never programmed. Final exact-domain 32-bit sums / 48-bit squared sums / 17-bit counts, continuous snapshot wiring and incremental source addressing reached the timing gate. ABI fields remain zero-extended 64/32 bits. These reductions preserve the complete 65,536-cell unsigned-16-bit domain and passed peak/zero/boundary fixtures.
+
+Vivado could simulate and program, but synthesis/implementation licenses for this device were unavailable. A legitimate EDIF import linked after deleting only nonfunctional Yosys hierarchy metadata; implementation then stopped at the normal license check. Final implementation used openXC7 and its explicit timing gate. No license, timing or design-rule checks were bypassed. Reproduction tools and immutable failed-attempt logs are retained; no upstream source was imported into the original RTL.
+
+This prototype implements runtime-programmable overlapping regions, maintained aggregates, threshold reactions and publication barriers over retained memory. It does not implement arbitrary instructions, timers, GPIO reactions, external DDR or packed event transport. The next performance hypothesis would require a different, pipelined/wider memory path, and new measurements. The present experiment is complete; no further build is running on its behalf.

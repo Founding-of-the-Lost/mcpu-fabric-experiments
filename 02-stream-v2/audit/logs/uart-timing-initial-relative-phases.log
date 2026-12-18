@@ -1,0 +1,6 @@
+PASS RX all256 byte values at peer divider=425 and four start phases
+PASS RX all256 byte values at peer divider=434 and four start phases
+PASS RX all256 byte values at peer divider=443 and four start phases
+PASS false-start, bad-stop rejection and recovery
+PASS UART timing: received=3073 transmitted=256, nominal and +/-2.1% input baud, framing faults
+tb_uart_timing.sv:58: $finish called at 369256030000 (1ps)

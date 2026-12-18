@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "physical_requests": 802,
+  "physical_runs": 148,
+  "normal_runs": 147,
+  "expected_faults": 1,
+  "frames": 1114,
+  "accepted_values": 44633092,
+  "simulated_engine_commands": 743,
+  "simulated_elapsed_clock_assertions_per_simulator": 144,
+  "rtl_sha256": {
+    "bank_engine.v": "59817af5a246fd13f9437d9bc0ecb3614116d52d32931f2d44017ad45fe46eb6",
+    "bank_top.v": "960e7c1f8f3fe57aac6b72f6a69974f53b2d03544f0a590a5d4087f525105e1d",
+    "mcpu_uart.v": "d6aa413a5716a286811127d61269ae12adfe166b500a5003150834c7eddad096"
+  },
+  "bitstream_sha256": "779b3397858ae5b066e801888bfe3b33281496015408f91b7061e3d2e9f43259",
+  "host_exe_sha256": "9dce39d54590d7ac98bb8e2a9a52c906d4ffec1e57f3272346f1ba49563ab093",
+  "fixtures_sha256": "34dbbfb7f859323caaa92a5695b472e5b08866e46e166bcd9c299c9a6f0a3453",
+  "timing": {
+    "engine.clk": {
+      "achieved": 52.41,
+      "constraint": 50.0
+    }
+  },
+  "scope": "Finite physical and simulation evidence, not exhaustive formal proof; nominal 50MHz, FPGA power unmeasured"
+}

@@ -1,0 +1,13 @@
+PASS onchip fixture=1 mode=1 log=5 shift=0 rounds=1 cycles=834 errors=0
+PASS onchip fixture=2 mode=0 log=5 shift=0 rounds=1 cycles=834 errors=0
+PASS onchip fixture=3 mode=1 log=7 shift=4 rounds=2 cycles=2914 errors=0
+PASS onchip fixture=4 mode=0 log=7 shift=4 rounds=2 cycles=1378 errors=0
+PASS onchip fixture=5 mode=1 log=10 shift=10 rounds=8 cycles=20482 errors=0
+PASS onchip fixture=6 mode=0 log=10 shift=10 rounds=8 cycles=3536 errors=0
+PASS onchip fixture=7 mode=0 log=8 shift=24 rounds=4 cycles=1776 errors=0
+PASS onchip fixture=8 mode=0 log=8 shift=1 rounds=3 cycles=6274 errors=0
+PASS onchip fixture=9 mode=2 log=8 shift=0 rounds=2 cycles=8706 errors=1
+PASS onchip fixture=10 mode=0 log=6 shift=24 rounds=16 cycles=4674 errors=0
+PASS onchip fixture=11 mode=1 log=6 shift=24 rounds=16 cycles=5250 errors=0
+PASS ONCHIP: exact independent cycle/work/map oracles, stable query snapshots, bad-CRC rejection and injected-result-fault detection
+tb_onchip.sv:58: $finish called at 5429000000 (1ps)

@@ -1,0 +1,111 @@
+# Lossless automatic resume across six FIFO-full stops, with a stepping source.
+memory 0 0 42330
+memory 0 17 42799
+memory 0 34 41392
+memory 0 51 41477
+memory 0 68 44174
+memory 0 85 43283
+memory 0 102 44004
+memory 0 119 46185
+memory 0 136 46834
+memory 0 153 45895
+memory 0 170 48584
+memory 0 187 48733
+memory 0 204 47142
+memory 0 221 47787
+memory 0 238 34620
+memory 0 255 33153
+memory 0 272 33290
+memory 0 289 35999
+memory 0 306 35168
+memory 0 323 35829
+memory 0 340 38014
+memory 0 357 38595
+memory 0 374 37716
+memory 0 391 40409
+memory 0 408 40866
+memory 0 425 38967
+memory 0 442 39608
+memory 0 459 59149
+memory 0 476 57750
+memory 0 493 57883
+memory 0 510 60652
+memory 0 527 59761
+memory 0 544 60410
+memory 0 561 62543
+memory 0 578 63184
+memory 0 595 61605
+memory 0 612 64814
+memory 0 629 65459
+memory 0 646 63492
+memory 0 663 64137
+memory 0 680 50962
+memory 0 697 49639
+memory 0 714 49768
+memory 0 731 52477
+memory 0 748 51526
+memory 0 765 52171
+memory 0 782 54364
+memory 0 799 54817
+memory 0 816 53418
+memory 0 833 56639
+memory 0 850 57216
+memory 0 867 55317
+memory 0 884 55966
+memory 0 901 10083
+memory 0 918 8692
+memory 0 935 8825
+memory 0 952 11458
+memory 0 969 10583
+memory 0 986 11224
+memory 0 1003 13741
+memory 0 1020 13878
+memory 0 1037 12475
+memory 0 1054 15628
+memory 0 1071 16273
+memory 0 1088 14362
+memory 0 1105 15087
+memory 0 1122 1904
+memory 0 1139 453
+memory 0 1156 590
+memory 0 1173 3283
+memory 0 1190 3748
+memory 0 1207 2857
+memory 0 1224 5554
+memory 0 1241 5639
+memory 0 1258 4232
+memory 0 1275 7453
+memory 0 1292 8166
+memory 0 1309 6251
+memory 0 1326 6908
+memory 0 1343 26433
+memory 0 1360 25034
+memory 0 1377 25183
+memory 0 1394 27680
+memory 0 1411 28341
+memory 0 1428 27454
+memory 0 1445 30083
+memory 0 1462 30228
+memory 0 1479 28825
+memory 0 1496 32098
+memory 0 1513 32759
+memory 0 1530 30840
+memory 0 1547 31437
+memory 0 1564 18262
+memory 0 1581 16859
+memory 0 1598 17324
+memory 0 1615 19505
+memory 0 1632 20154
+memory 0 1649 19215
+memory 0 1666 21904
+memory 0 1683 22117
+node 0 1 0 48 3 0xffffffff 0
+node 1 15 48 48 7 0xffffffff 31
+node 2 12 32 48 3 0xffffffff 0
+commit
+tick 100 0 17 0 0
+drain
+readnode 0
+readnode 1
+readnode 2
+query

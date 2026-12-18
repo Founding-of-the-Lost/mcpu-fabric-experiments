@@ -1,0 +1,17 @@
+TICK_CLOCK_PASS command=149 ticks=64 clocks=71
+TICK_CLOCK_PASS command=219 ticks=16 clocks=23
+TICK_CLOCK_PASS command=236 ticks=16 clocks=23
+TICK_CLOCK_PASS command=253 ticks=16 clocks=23
+TICK_CLOCK_PASS command=270 ticks=16 clocks=23
+TICK_CLOCK_PASS command=356 ticks=64 clocks=260
+TICK_CLOCK_PASS command=426 ticks=16 clocks=68
+TICK_CLOCK_PASS command=443 ticks=16 clocks=68
+TICK_CLOCK_PASS command=460 ticks=16 clocks=68
+TICK_CLOCK_PASS command=477 ticks=16 clocks=68
+TICK_CLOCK_PASS command=563 ticks=16 clocks=23
+TICK_CLOCK_PASS command=583 ticks=16 clocks=23
+TICK_CLOCK_PASS command=600 ticks=8 clocks=15
+DIFF command=627 op=10 byte=32 actual=a0 expected=c0
+DIFF command=627 op=10 byte=40 actual=2e expected=2c
+FATAL: /opt/mcpu-context-v8-candidate11/tests/tb_contexts.sv:26: mismatch fields=2
+       Time: 277160000  Scope: tb_contexts

@@ -1,0 +1,17 @@
+TICK_CLOCK_PASS command=5 ticks=16 clocks=23
+TICK_CLOCK_PASS command=22 ticks=16 clocks=23
+TICK_CLOCK_PASS command=39 ticks=16 clocks=23
+TICK_CLOCK_PASS command=56 ticks=16 clocks=23
+TICK_CLOCK_PASS command=74 ticks=16 clocks=68
+TICK_CLOCK_PASS command=91 ticks=16 clocks=68
+TICK_CLOCK_PASS command=108 ticks=16 clocks=68
+TICK_CLOCK_PASS command=125 ticks=16 clocks=68
+TICK_CLOCK_PASS command=146 ticks=512 clocks=519
+TICK_CLOCK_PASS command=152 ticks=512 clocks=519
+TICK_CLOCK_PASS command=161 ticks=512 clocks=519
+TICK_CLOCK_PASS command=168 ticks=16 clocks=23
+TICK_CLOCK_PASS command=185 ticks=16 clocks=23
+TICK_CLOCK_PASS command=202 ticks=16 clocks=23
+TICK_CLOCK_PASS command=219 ticks=16 clocks=23
+ALL_CONTEXT_NOTIFICATION_PASS commands=304
+/opt/mcpu-c11-check-cache/beccc554be4cd3d1aad9f51fc0d9da74ac187691a0f57ad6c3d55a035265a098/tests/tb_context_notify.sv:33: $finish called at 227500000 (1ps)

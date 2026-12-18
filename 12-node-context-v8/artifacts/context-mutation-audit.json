@@ -1,0 +1,42 @@
+[
+  {
+    "name": "missing_inflight_reservation",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "cross_context_node_source",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "wrong_accumulator_prior",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "shared_context_epoch",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "issue_context_tag",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "full_evaluation_false_publications",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "shared_dependency_history",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "missing_source_route_activation",
+    "detected": true,
+    "returncode": 1
+  }
+]

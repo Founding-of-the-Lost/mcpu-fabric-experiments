@@ -1,0 +1,2 @@
+FATAL: /opt/mcpu-notification-stream-v1/tests/tb_notification.sv:15: oracle mismatch cycle=3 ready=1/1 valid=0/1 word=00000000/80000000 queued= 0/          0
+       Time: 81000  Scope: tb_notification

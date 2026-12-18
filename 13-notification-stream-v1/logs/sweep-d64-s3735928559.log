@@ -1,0 +1,2 @@
+ALL_NOTIFICATION_FIFO_PASS cycles=20262 accepted=11059 delivered=9804
+/opt/mcpu-notification-stream-v1/tests/sweep/d64-s3735928559/tb.sv:22: $finish called at 405251000 (1ps)

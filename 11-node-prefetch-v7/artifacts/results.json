@@ -1,0 +1,487 @@
+{
+  "status": "PHYSICAL_RESULTS_PASS",
+  "v7_recorded_request_pairs": 18953,
+  "new_v6_baseline_requests": 4839,
+  "cases": [
+    {
+      "name": "static_zero",
+      "ticks": 1,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "static_zero",
+      "ticks": 16,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "static_zero",
+      "ticks": 2048,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "static_zero",
+      "ticks": 65535,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "static_nonzero",
+      "ticks": 1,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "static_nonzero",
+      "ticks": 16,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "static_nonzero",
+      "ticks": 2048,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "static_nonzero",
+      "ticks": 65535,
+      "v6_cycles": 1,
+      "v7_cycles": 1,
+      "speedup": 1.0,
+      "v6_kernel_ns": 20,
+      "v7_kernel_ns": 20
+    },
+    {
+      "name": "independent_counters",
+      "ticks": 1,
+      "v6_cycles": 4,
+      "v7_cycles": 4,
+      "speedup": 1.0,
+      "v6_kernel_ns": 80,
+      "v7_kernel_ns": 80
+    },
+    {
+      "name": "independent_counters",
+      "ticks": 16,
+      "v6_cycles": 64,
+      "v7_cycles": 64,
+      "speedup": 1.0,
+      "v6_kernel_ns": 1280,
+      "v7_kernel_ns": 1280
+    },
+    {
+      "name": "independent_counters",
+      "ticks": 2048,
+      "v6_cycles": 8192,
+      "v7_cycles": 8192,
+      "speedup": 1.0,
+      "v6_kernel_ns": 163840,
+      "v7_kernel_ns": 163840
+    },
+    {
+      "name": "independent_counters",
+      "ticks": 65535,
+      "v6_cycles": 262140,
+      "v7_cycles": 262140,
+      "speedup": 1.0,
+      "v6_kernel_ns": 5242800,
+      "v7_kernel_ns": 5242800
+    },
+    {
+      "name": "epoch_feedback",
+      "ticks": 1,
+      "v6_cycles": 4,
+      "v7_cycles": 4,
+      "speedup": 1.0,
+      "v6_kernel_ns": 80,
+      "v7_kernel_ns": 80
+    },
+    {
+      "name": "epoch_feedback",
+      "ticks": 16,
+      "v6_cycles": 64,
+      "v7_cycles": 64,
+      "speedup": 1.0,
+      "v6_kernel_ns": 1280,
+      "v7_kernel_ns": 1280
+    },
+    {
+      "name": "epoch_feedback",
+      "ticks": 2048,
+      "v6_cycles": 8192,
+      "v7_cycles": 8192,
+      "speedup": 1.0,
+      "v6_kernel_ns": 163840,
+      "v7_kernel_ns": 163840
+    },
+    {
+      "name": "epoch_feedback",
+      "ticks": 65535,
+      "v6_cycles": 262140,
+      "v7_cycles": 262140,
+      "speedup": 1.0,
+      "v6_kernel_ns": 5242800,
+      "v7_kernel_ns": 5242800
+    },
+    {
+      "name": "sparse_memory",
+      "ticks": 1,
+      "v6_cycles": 3,
+      "v7_cycles": 3,
+      "speedup": 1.0,
+      "v6_kernel_ns": 60,
+      "v7_kernel_ns": 60
+    },
+    {
+      "name": "sparse_memory",
+      "ticks": 16,
+      "v6_cycles": 83,
+      "v7_cycles": 53,
+      "speedup": 1.5660377358490567,
+      "v6_kernel_ns": 1660,
+      "v7_kernel_ns": 1060
+    },
+    {
+      "name": "sparse_memory",
+      "ticks": 2048,
+      "v6_cycles": 10253,
+      "v7_cycles": 6159,
+      "speedup": 1.664718298425069,
+      "v6_kernel_ns": 205060,
+      "v7_kernel_ns": 123180
+    }
+  ],
+  "dense_memory_runs": [
+    {
+      "command": 4147,
+      "logical_ticks": 64,
+      "cycles": 258,
+      "flags": 2,
+      "step": 1,
+      "status": 0,
+      "source_skips": 63,
+      "bulk_ticks": 0,
+      "v6_cycles": 384,
+      "speedup": 1.4883720930232558
+    },
+    {
+      "command": 4148,
+      "logical_ticks": 64,
+      "cycles": 258,
+      "flags": 3,
+      "step": 1,
+      "status": 0,
+      "source_skips": 63,
+      "bulk_ticks": 0,
+      "v6_cycles": 384,
+      "speedup": 1.4883720930232558
+    },
+    {
+      "command": 4149,
+      "logical_ticks": 16,
+      "cycles": 66,
+      "flags": 0,
+      "step": 1,
+      "status": 5,
+      "source_skips": 15,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.4545454545454546
+    },
+    {
+      "command": 4166,
+      "logical_ticks": 16,
+      "cycles": 64,
+      "flags": 0,
+      "step": 1,
+      "status": 5,
+      "source_skips": 16,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.5
+    },
+    {
+      "command": 4183,
+      "logical_ticks": 16,
+      "cycles": 64,
+      "flags": 0,
+      "step": 1,
+      "status": 5,
+      "source_skips": 16,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.5
+    },
+    {
+      "command": 4200,
+      "logical_ticks": 16,
+      "cycles": 64,
+      "flags": 0,
+      "step": 1,
+      "status": 0,
+      "source_skips": 16,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.5
+    },
+    {
+      "command": 4217,
+      "logical_ticks": 64,
+      "cycles": 196,
+      "flags": 2,
+      "step": 2047,
+      "status": 0,
+      "source_skips": 63,
+      "bulk_ticks": 0,
+      "v6_cycles": 322,
+      "speedup": 1.6428571428571428
+    },
+    {
+      "command": 4218,
+      "logical_ticks": 65,
+      "cycles": 202,
+      "flags": 2,
+      "step": 17,
+      "status": 0,
+      "source_skips": 64,
+      "bulk_ticks": 0,
+      "v6_cycles": 330,
+      "speedup": 1.6336633663366336
+    },
+    {
+      "command": 4219,
+      "logical_ticks": 65,
+      "cycles": 199,
+      "flags": 2,
+      "step": 2040,
+      "status": 0,
+      "source_skips": 64,
+      "bulk_ticks": 0,
+      "v6_cycles": 327,
+      "speedup": 1.64321608040201
+    },
+    {
+      "command": 4220,
+      "logical_ticks": 1,
+      "cycles": 6,
+      "flags": 2,
+      "step": 1,
+      "status": 0,
+      "source_skips": 0,
+      "bulk_ticks": 0,
+      "v6_cycles": 6,
+      "speedup": 1.0
+    },
+    {
+      "command": 4221,
+      "logical_ticks": 1,
+      "cycles": 3,
+      "flags": 2,
+      "step": 1,
+      "status": 0,
+      "source_skips": 1,
+      "bulk_ticks": 0,
+      "v6_cycles": 3,
+      "speedup": 1.0
+    },
+    {
+      "command": 4224,
+      "logical_ticks": 64,
+      "cycles": 258,
+      "flags": 2,
+      "step": 1,
+      "status": 0,
+      "source_skips": 63,
+      "bulk_ticks": 0,
+      "v6_cycles": 384,
+      "speedup": 1.4883720930232558
+    },
+    {
+      "command": 4226,
+      "logical_ticks": 16,
+      "cycles": 66,
+      "flags": 0,
+      "step": 1,
+      "status": 5,
+      "source_skips": 15,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.4545454545454546
+    },
+    {
+      "command": 4243,
+      "logical_ticks": 16,
+      "cycles": 64,
+      "flags": 0,
+      "step": 1,
+      "status": 5,
+      "source_skips": 16,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.5
+    },
+    {
+      "command": 4260,
+      "logical_ticks": 16,
+      "cycles": 64,
+      "flags": 0,
+      "step": 1,
+      "status": 5,
+      "source_skips": 16,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.5
+    },
+    {
+      "command": 4277,
+      "logical_ticks": 16,
+      "cycles": 64,
+      "flags": 0,
+      "step": 1,
+      "status": 0,
+      "source_skips": 16,
+      "bulk_ticks": 0,
+      "v6_cycles": 96,
+      "speedup": 1.5
+    },
+    {
+      "command": 4294,
+      "logical_ticks": 32,
+      "cycles": 192,
+      "flags": 6,
+      "step": 1,
+      "status": 0,
+      "source_skips": 0,
+      "bulk_ticks": 0,
+      "v6_cycles": 192,
+      "speedup": 1.0
+    },
+    {
+      "command": 4295,
+      "logical_ticks": 64,
+      "cycles": 258,
+      "flags": 2,
+      "step": 1,
+      "status": 0,
+      "source_skips": 63,
+      "bulk_ticks": 0,
+      "v6_cycles": 384,
+      "speedup": 1.4883720930232558
+    }
+  ],
+  "client_exact_frames": 100,
+  "campaigns": {
+    "physical-hardware-raw.jsonl": {
+      "requests": 1599,
+      "logical_ticks": 8719,
+      "kernel_clocks": 19009
+    },
+    "physical-legacy-hardware-raw.jsonl": {
+      "requests": 1599,
+      "logical_ticks": 8719,
+      "kernel_clocks": 52314
+    },
+    "benchmark-raw.jsonl": {
+      "requests": 6028,
+      "logical_ticks": 2724650,
+      "kernel_clocks": 10909125
+    },
+    "example-backpressure-resume-raw.jsonl": {
+      "requests": 316,
+      "logical_ticks": 100,
+      "kernel_clocks": 402,
+      "popped_frames": 100
+    },
+    "example-feedback-lossless-fast-raw.jsonl": {
+      "requests": 36,
+      "logical_ticks": 16,
+      "kernel_clocks": 64,
+      "popped_frames": 16
+    },
+    "example-feedback-lossless-legacy-raw.jsonl": {
+      "requests": 36,
+      "logical_ticks": 16,
+      "kernel_clocks": 96,
+      "popped_frames": 16
+    },
+    "example-feedback-timer-raw.jsonl": {
+      "requests": 22,
+      "logical_ticks": 12,
+      "kernel_clocks": 50,
+      "popped_frames": 12
+    },
+    "example-max-ticks-raw.jsonl": {
+      "requests": 263,
+      "logical_ticks": 131070,
+      "kernel_clocks": 458874,
+      "popped_frames": 0
+    },
+    "example-memory-preparation-raw.jsonl": {
+      "requests": 36,
+      "logical_ticks": 8,
+      "kernel_clocks": 27,
+      "popped_frames": 4
+    },
+    "example-prefetch-memory-raw.jsonl": {
+      "requests": 4312,
+      "logical_ticks": 612,
+      "kernel_clocks": 2346,
+      "popped_frames": 128
+    },
+    "example-prefetch-stop-safety-raw.jsonl": {
+      "requests": 259,
+      "logical_ticks": 113,
+      "kernel_clocks": 467,
+      "popped_frames": 112
+    },
+    "example-prefetch-stress-raw.jsonl": {
+      "requests": 268,
+      "logical_ticks": 327740,
+      "kernel_clocks": 1049189,
+      "popped_frames": 0
+    },
+    "example-routing-sweep-raw.jsonl": {
+      "requests": 4042,
+      "logical_ticks": 132,
+      "kernel_clocks": 656,
+      "popped_frames": 0
+    },
+    "example-sensor-filter-raw.jsonl": {
+      "requests": 22,
+      "logical_ticks": 12,
+      "kernel_clocks": 34,
+      "popped_frames": 4
+    },
+    "example-speed-safety-raw.jsonl": {
+      "requests": 113,
+      "logical_ticks": 474,
+      "kernel_clocks": 620,
+      "popped_frames": 70
+    }
+  },
+  "scope": "Kernel clocks at nominal 50MHz; no UART/setup/CPU-system/power/external-memory speed claim"
+}

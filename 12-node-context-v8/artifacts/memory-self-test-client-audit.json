@@ -1,0 +1,15 @@
+{
+  "scope": "Physical programmable on-chip RAM diagnostic; not DDR or CPU performance",
+  "packets": 787,
+  "patterns": 2,
+  "clean_word_checks": 131072,
+  "faulted_word_checks": 131072,
+  "injected_single_bit_faults": 64,
+  "detected_faults": 64,
+  "recoveries": 64,
+  "prepared_frames": 148,
+  "final_node_reads": 128,
+  "global_ticks": 41000,
+  "kernel_cycles": 164078,
+  "raw_sha256": "c173b1f8d51976ae2e13a11beaf0c99cbf0c6cc0a166fa9d600076d44c06a638"
+}

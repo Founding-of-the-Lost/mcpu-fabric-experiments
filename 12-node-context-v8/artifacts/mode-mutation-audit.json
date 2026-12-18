@@ -1,0 +1,7 @@
+[
+  {
+    "name": "missing_context_mode_activation",
+    "detected": true,
+    "returncode": 1
+  }
+]

@@ -1,0 +1,13 @@
+# Completed v7 checkpoint
+
+All implementation, timing, simulation, mutation, physical and saved-result checks pass. See RESULTS.md. No work remains pending in this revision. V7 is loaded; flash unchanged; final reset/query zero state and empty queue. Bit SHA256 b7e3d9e2985d2c87d5bcf908ba3d1c621f8fa6373b73fd16131a4e308e7cd57e.
+
+Canonical: this directory. Windows stage C:\Users\user\AppData\Local\Temp\mcpu-prefetch-v7. Final Linux /opt/mcpu-prefetch-v7. Candidate1/2 folders are rejected development archives, not final builds. They missed placement timing40.31/42.23MHz and were stopped before final routed timing. Accepted candidate3 routed58.24MHz PASS50. Source frozen before programming; gates bind RTL/host/fixtures/binaries. Mapped9206FF,36316LUT,1227CARRY4,1DSP,32RAMB36,99RAM32M,oneclock/threeports; +28FF/+773LUT vs v6, no node/bank reduction.
+
+Icarus: primary1599,legacy1599,bounded6028(cap2048),safety113,UART33,fullRAMinitialization/patterns,stress263,routing4042,resume316,dense4312,longmemory268,stop259. XSim: primary/legacy/full6028/safety/dense/longmemory/stop. Independent elapsed-clock assertions pass. Six prior scheduler and six prefetch mutants detected. Stale-held mutant escaped initial dense test but targeted stop/source-switch case catches it. Rust14tests/fmt/strictClippy pass; baseline worker14tests plus physical259 pass.
+
+Physical18953recorded packet pairs +100independentclient frames. New v6 baselines4839packets recorded before reprogramming. Dense64rows384->258clocks(1.488x), memory2048rows10253->6159(1.665x), client100ticks600->402 with6queue stops/cursor1700. All19cases unchanged or faster,57measured mode pairs. Primary/benchmark/application functional bodies match actual v6; legacy1599 entire packet stream matches byte-for-byte. Every frame and CRC checked. Sourcephaseskipdiagnostics count overlapped phases, not eliminated BRAMreads/watts.
+
+ABI9MCN6 unchanged. Next-row cache is held in BRAMoutputs, committed held values remain logical-current for synthetic transitions. Readmemory invalidates nextcache; writes/commit/reset invalidate. Queued resumes may reuse prepared nextrow. No concurrent writer, externalDDR/PCIe or GPIOadapter. Kernel timing excludes UART/setup; no new CPU/system/power claim. Partial pipeline remains4clocks/active row.
+
+Full225-file v6 backup and original verified unchanged; BACKUP.json/PRESERVATION.json. Failed candidate archives and structural fan-in traces retained. Final reports, source/physical verification, plots and inventory are authoritative here; stages are build caches. No additional programming or tests needed unless source changes or a new concern is found.

@@ -1,0 +1,19 @@
+# Runtime graph: masked change detector, threshold, delayed AND, retained accumulator.
+# node id operation source_a source_b flags relevance_mask immediate
+node 0 1 0 48 3 0xff 0
+node 1 9 1 48 3 0xffffffff 50
+node 2 2 32 33 3 1 0
+node 3 12 34 48 3 0xffffffff 0
+commit
+memory 0 0 1
+memory 1 0 10
+tick 4 0 0 0 0
+drain
+# 1 -> 257 changes raw memory, but the relevant low byte is unchanged.
+memory 0 0 257
+tick 4 0 0 0 0
+drain
+memory 1 0 70
+tick 4 0 0 0 0
+drain
+query

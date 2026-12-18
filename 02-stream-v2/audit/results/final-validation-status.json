@@ -1,0 +1,13 @@
+{
+    "final_rust_unit_test_count":  11,
+    "unit_tests_exit_code":  0,
+    "strict_all_target_clippy_exit_code":  0,
+    "formatting_completed":  true,
+    "post_hardening_hardware_replay_passed":  true,
+    "uart_phase_corrected_run_passed":  true,
+    "full_core_formal_base_passed":  true,
+    "full_core_temporal_induction_passed":  true,
+    "all_five_reachable_covers_passed":  true,
+    "all_five_mutants_caught":  true,
+    "FPGA_image_changed_during_audit":  false
+}

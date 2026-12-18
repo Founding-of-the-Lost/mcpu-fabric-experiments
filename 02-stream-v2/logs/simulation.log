@@ -1,0 +1,2 @@
+PASS stream protocol: requests=60 changed_values_checked=13047, actual data, masks, reset, CRC rejection, invalid address, truncation, seeded random
+tb_stream.sv:83: $finish called at 185845460000 (1ps)

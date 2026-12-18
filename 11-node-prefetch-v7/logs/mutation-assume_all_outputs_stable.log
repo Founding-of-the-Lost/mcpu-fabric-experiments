@@ -1,0 +1,6 @@
+DIFF command=3 op=7 byte=24 actual=01 expected=12
+DIFF command=3 op=7 byte=32 actual=11 expected=00
+DIFF command=3 op=7 byte=123 actual=05 expected=48
+DIFF command=3 op=7 byte=143 actual=11 expected=00
+FATAL: /opt/mcpu-prefetch-v7/tests/tb_safety.sv:20: mismatch fields=4
+       Time: 82320000  Scope: tb_safety

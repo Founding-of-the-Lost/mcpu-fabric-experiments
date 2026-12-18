@@ -1,0 +1,9 @@
+TICK_CLOCK_PASS command=205 ticks=16 clocks=99
+TICK_CLOCK_PASS command=222 ticks=16 clocks=99
+TICK_CLOCK_PASS command=239 ticks=16 clocks=99
+TICK_CLOCK_PASS command=256 ticks=16 clocks=99
+TICK_CLOCK_PASS command=273 ticks=16 clocks=99
+TICK_CLOCK_PASS command=290 ticks=16 clocks=99
+TICK_CLOCK_PASS command=307 ticks=4 clocks=27
+ALL_RESUME_PASS commands=316
+tests/tb_resume.sv:26: $finish called at 123180000 (1ps)

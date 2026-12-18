@@ -1,0 +1,2 @@
+ALL_FABRIC_MEMORY_PASS initial_clear_reads=65536 patterned_writes=131072 patterned_reads=131072
+tests/tb_memory.sv:13: $finish called at 34119660000 (1ps)

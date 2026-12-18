@@ -1,0 +1,7 @@
+TICK_CLOCK_PASS command=291 ticks=1 clocks=6
+TICK_CLOCK_PASS command=293 ticks=3 clocks=17
+TICK_CLOCK_PASS command=345 ticks=1 clocks=9
+DIFF command=348 op=7 byte=123 actual=1e expected=20
+DIFF command=348 op=7 byte=151 actual=05 expected=04
+FATAL: /opt/mcpu-context-v8-candidate11/tests/tb_nodes.sv:20: mismatch fields=2
+       Time: 115540000  Scope: tb_nodes

@@ -1,0 +1,13 @@
+{
+  "scope": "Configuration frame-word round trip only; excludes frame ECC bits word50[12:0], not FPGA logical equivalence or physical readback",
+  "verified": true,
+  "frames": 27850,
+  "words_compared": 2812850,
+  "decoded_one_bits": 3320888,
+  "deliberate_bit_change_detected": true,
+  "files": {
+    "bank.frames": "1fb445ff446dedd9ed6f6df76d0900801c1a6058a8581a4319c56931dd2fea21",
+    "bank.bits": "1aecaebc385fa93e87a1bb51500bc186ce72a14f030081072062e303ee6f6a23",
+    "artifacts/mcpu_banked.bit": "4e6f30bc4d99197d231fc1b78d8afa2c5a25b0feae33d018a9e608731873e44f"
+  }
+}

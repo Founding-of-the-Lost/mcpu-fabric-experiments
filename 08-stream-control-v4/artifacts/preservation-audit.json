@@ -1,0 +1,7 @@
+{
+  "prior_files": 107,
+  "backup": "\\\\<NAS>\\share\\FPGA\\backups\\before-stream-v4-20261026-222812\\dirty-control-v3",
+  "sha256_all_equal": true,
+  "rtl_and_host_stage_equal": true,
+  "clock_testbench_equal": true
+}

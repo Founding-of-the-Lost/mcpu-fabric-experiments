@@ -1,0 +1,2 @@
+ALL_FABRIC_MEMORY_PASS initial_clear_reads=65536 patterned_writes=131072 patterned_reads=131072
+/opt/mcpu-c11-check-cache/48d5c9e229733ee38b73409a35631b8cee3f368ef58f0c73af6393de2246db4a/tests/tb_memory.sv:13: $finish called at 34119660000 (1ps)

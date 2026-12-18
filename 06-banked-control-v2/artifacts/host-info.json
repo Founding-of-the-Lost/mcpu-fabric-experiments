@@ -1,0 +1,18 @@
+{
+    "date":  "2026-10-26",
+    "cpu":  "Intel Core i7-14700",
+    "cores":  20,
+    "logical_processors":  28,
+    "rust_target":  "x86_64-pc-windows-gnu",
+    "rust_version":  "1.78.0",
+    "linker":  "rust-lld",
+    "rustflags":  "-C linker-flavor=ld.lld -C target-cpu=native",
+    "profile":  "release",
+    "cpu_trials_per_candidate":  8,
+    "min_timed_ns_per_trial":  50000000,
+    "cpu_affinity_locked":  false,
+    "cpu_frequency_locked":  false,
+    "clock_nominal_hz":  50000000,
+    "clock_calibrated":  false,
+    "scope":  "warm RAM component measurements; no background implementation/simulation jobs during CPU trials"
+}

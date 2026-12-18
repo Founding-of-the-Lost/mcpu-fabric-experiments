@@ -1,0 +1,8 @@
+{
+  "scope": "Software queue model and vectors; not hardware results",
+  "cycles": 102081,
+  "accepted": 58243,
+  "delivered": 58044,
+  "reset_discarded": 199,
+  "final_queue": 0
+}

@@ -1,0 +1,17 @@
+{
+    "completed_utc":  "2026-10-26T19:47:05.9822500Z",
+    "backup_files_reverified":  154,
+    "build_input_hashes_verified":  15,
+    "physical_runs_passed":  30,
+    "frame_inferences":  16230,
+    "internal_state_mismatches":  0,
+    "volatile_programming_only":  true,
+    "flash_modified":  false,
+    "tested_clock_hz":  50000000,
+    "timing_estimate_mhz":  94.89,
+    "bitstream_sha256":  "bae6c423cb7edb3eed4ccdeeeea22c3da1ce4dafe63449a75039703011045f35",
+    "rust_unit_tests":  5,
+    "strict_clippy_passed":  true,
+    "rustfmt_check_passed":  true,
+    "platform_validated":  "Windows host with Ubuntu WSL FPGA build; not macOS/Linux host validation"
+}

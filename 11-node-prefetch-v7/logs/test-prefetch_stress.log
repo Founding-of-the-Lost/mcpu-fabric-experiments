@@ -1,0 +1,2 @@
+ALL_PREFETCH_STRESS_PASS commands=268 runs=6 reads=196666 fast=1049189 baseline=1442521
+tests/tb_prefetch_stress.sv:33: $finish called at 50084260000 (1ps)

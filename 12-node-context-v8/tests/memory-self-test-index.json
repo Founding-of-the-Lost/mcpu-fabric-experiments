@@ -1,0 +1,384 @@
+[
+  {
+    "pattern": 0,
+    "damaged": false,
+    "banks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "start_epoch": 2,
+    "offset": 1,
+    "errors": {}
+  },
+  {
+    "pattern": 0,
+    "damaged": false,
+    "banks": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "start_epoch": 2052,
+    "offset": 3,
+    "errors": {}
+  },
+  {
+    "pattern": 0,
+    "damaged": false,
+    "banks": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "start_epoch": 4102,
+    "offset": 5,
+    "errors": {}
+  },
+  {
+    "pattern": 0,
+    "damaged": false,
+    "banks": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "start_epoch": 6152,
+    "offset": 7,
+    "errors": {}
+  },
+  {
+    "pattern": 0,
+    "damaged": false,
+    "banks": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "start_epoch": 8202,
+    "offset": 9,
+    "errors": {}
+  },
+  {
+    "pattern": 0,
+    "damaged": true,
+    "banks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "start_epoch": 10252,
+    "offset": 11,
+    "errors": {
+      "0": 313,
+      "1": 372,
+      "2": 431,
+      "3": 490,
+      "4": 549,
+      "5": 608,
+      "6": 667
+    }
+  },
+  {
+    "pattern": 0,
+    "damaged": true,
+    "banks": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "start_epoch": 12302,
+    "offset": 13,
+    "errors": {
+      "7": 726,
+      "8": 785,
+      "9": 844,
+      "10": 903,
+      "11": 962,
+      "12": 1021,
+      "13": 1080
+    }
+  },
+  {
+    "pattern": 0,
+    "damaged": true,
+    "banks": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "start_epoch": 14352,
+    "offset": 15,
+    "errors": {
+      "14": 1139,
+      "15": 1198,
+      "16": 1257,
+      "17": 1316,
+      "18": 1375,
+      "19": 1434,
+      "20": 1493
+    }
+  },
+  {
+    "pattern": 0,
+    "damaged": true,
+    "banks": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "start_epoch": 16402,
+    "offset": 17,
+    "errors": {
+      "21": 1552,
+      "22": 1611,
+      "23": 1670,
+      "24": 1729,
+      "25": 1788,
+      "26": 1847,
+      "27": 1906
+    }
+  },
+  {
+    "pattern": 0,
+    "damaged": true,
+    "banks": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "start_epoch": 18452,
+    "offset": 19,
+    "errors": {
+      "28": 1965,
+      "29": 2024,
+      "30": 35,
+      "31": 94
+    }
+  },
+  {
+    "pattern": 1,
+    "damaged": false,
+    "banks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "start_epoch": 20502,
+    "offset": 21,
+    "errors": {}
+  },
+  {
+    "pattern": 1,
+    "damaged": false,
+    "banks": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "start_epoch": 22552,
+    "offset": 23,
+    "errors": {}
+  },
+  {
+    "pattern": 1,
+    "damaged": false,
+    "banks": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "start_epoch": 24602,
+    "offset": 25,
+    "errors": {}
+  },
+  {
+    "pattern": 1,
+    "damaged": false,
+    "banks": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "start_epoch": 26652,
+    "offset": 27,
+    "errors": {}
+  },
+  {
+    "pattern": 1,
+    "damaged": false,
+    "banks": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "start_epoch": 28702,
+    "offset": 29,
+    "errors": {}
+  },
+  {
+    "pattern": 1,
+    "damaged": true,
+    "banks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "start_epoch": 30752,
+    "offset": 31,
+    "errors": {
+      "0": 313,
+      "1": 372,
+      "2": 431,
+      "3": 490,
+      "4": 549,
+      "5": 608,
+      "6": 667
+    }
+  },
+  {
+    "pattern": 1,
+    "damaged": true,
+    "banks": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "start_epoch": 32802,
+    "offset": 33,
+    "errors": {
+      "7": 726,
+      "8": 785,
+      "9": 844,
+      "10": 903,
+      "11": 962,
+      "12": 1021,
+      "13": 1080
+    }
+  },
+  {
+    "pattern": 1,
+    "damaged": true,
+    "banks": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "start_epoch": 34852,
+    "offset": 35,
+    "errors": {
+      "14": 1139,
+      "15": 1198,
+      "16": 1257,
+      "17": 1316,
+      "18": 1375,
+      "19": 1434,
+      "20": 1493
+    }
+  },
+  {
+    "pattern": 1,
+    "damaged": true,
+    "banks": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "start_epoch": 36902,
+    "offset": 37,
+    "errors": {
+      "21": 1552,
+      "22": 1611,
+      "23": 1670,
+      "24": 1729,
+      "25": 1788,
+      "26": 1847,
+      "27": 1906
+    }
+  },
+  {
+    "pattern": 1,
+    "damaged": true,
+    "banks": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "start_epoch": 38952,
+    "offset": 39,
+    "errors": {
+      "28": 1965,
+      "29": 2024,
+      "30": 35,
+      "31": 94
+    }
+  }
+]

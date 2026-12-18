@@ -1,0 +1,16 @@
+{
+  "scope": "XSim simulation; no physical result",
+  "rtl_sha256": "75c376bdc7971a972e308dffc0f151de3c17a92bc9f738f20303186038954c3c",
+  "cases": [
+    {
+      "depth": 2,
+      "seed": 3735928559,
+      "passed": true
+    },
+    {
+      "depth": 64,
+      "seed": 3735928559,
+      "passed": true
+    }
+  ]
+}

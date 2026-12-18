@@ -1,0 +1,17 @@
+TICK_CLOCK_PASS command=3 ticks=18 clocks=75
+TICK_CLOCK_PASS command=8 ticks=32 clocks=100
+TICK_CLOCK_PASS command=13 ticks=16 clocks=67
+TICK_CLOCK_PASS command=30 ticks=16 clocks=67
+TICK_CLOCK_PASS command=47 ticks=16 clocks=67
+TICK_CLOCK_PASS command=64 ticks=16 clocks=67
+TICK_CLOCK_PASS command=86 ticks=32 clocks=104
+TICK_CLOCK_PASS command=96 ticks=100 clocks=13
+TICK_CLOCK_PASS command=100 ticks=10 clocks=9
+DIFF command=101 op=7 byte=24 actual=01 expected=09
+DIFF command=101 op=7 byte=32 actual=75 expected=6d
+DIFF command=101 op=7 byte=40 actual=01 expected=09
+DIFF command=101 op=7 byte=123 actual=11 expected=40
+DIFF command=101 op=7 byte=143 actual=73 expected=6b
+DIFF command=101 op=7 byte=151 actual=74 expected=6c
+FATAL: /opt/mcpu-prefetch-v7/tests/tb_safety.sv:20: mismatch fields=6
+       Time: 264920000  Scope: tb_safety

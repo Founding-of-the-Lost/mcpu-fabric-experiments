@@ -1,0 +1,402 @@
+{
+  "scope": "Packed-netlist constant propagation through local LUT buffers proves each CARRY4 S=1, so CO=S?CI:DI ignores unrouted DI. Required final constant sinks all bridged. Not whole-bitstream equivalence.",
+  "verified": true,
+  "unrouted_dontcare_pins": [
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93106.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI1",
+      "selection_pin": "S1",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93106.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93106.genblk1.slice[0].genblk1.carry4$split$17687",
+      "ignored_input": "DI1",
+      "selection_pin": "S1",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93106.genblk1.slice[0].genblk1.carry4$split$17699",
+      "ignored_input": "DI0",
+      "selection_pin": "S0",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93106.genblk1.slice[0].genblk1.carry4$split$17699",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93106.genblk1.slice[0].genblk1.carry4$split$17699",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93445.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI1",
+      "selection_pin": "S1",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93445.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93445.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93445.genblk1.slice[0].genblk1.carry4$split$17761",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93457.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93693.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93699.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI1",
+      "selection_pin": "S1",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93699.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93717.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93717.genblk1.slice[0].genblk1.carry4$split$17881",
+      "ignored_input": "DI0",
+      "selection_pin": "S0",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93723.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93729.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93843.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93857.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI1",
+      "selection_pin": "S1",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93857.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93857.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93868.genblk1.slice[0].genblk1.carry4$split$17965",
+      "ignored_input": "DI0",
+      "selection_pin": "S0",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93882.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI1",
+      "selection_pin": "S1",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93882.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI2",
+      "selection_pin": "S2",
+      "selection_proven_one": true
+    },
+    {
+      "cell": "$auto$alumacc.cc:512:replace_alu$93882.genblk1.slice[0].genblk1.carry4",
+      "ignored_input": "DI3",
+      "selection_pin": "S3",
+      "selection_proven_one": true
+    }
+  ],
+  "constant_proof": {
+    "314986": {
+      "driver": "$PACKER_VCC_NET$LUT$17702",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "314988": {
+      "driver": "$PACKER_VCC_NET$LUT$17704",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "314980": {
+      "driver": "$PACKER_VCC_NET$LUT$17696",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "314992": {
+      "driver": "$PACKER_VCC_NET$LUT$17708",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "314974": {
+      "driver": "$PACKER_VCC_NET$LUT$17690",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "314976": {
+      "driver": "$PACKER_VCC_NET$LUT$17692",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315048": {
+      "driver": "$PACKER_VCC_NET$LUT$17764",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315050": {
+      "driver": "$PACKER_VCC_NET$LUT$17766",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315052": {
+      "driver": "$PACKER_VCC_NET$LUT$17768",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315036": {
+      "driver": "$PACKER_VCC_NET$LUT$17752",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315062": {
+      "driver": "$PACKER_VCC_NET$LUT$17778",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315124": {
+      "driver": "$PACKER_VCC_NET$LUT$17840",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315132": {
+      "driver": "$PACKER_VCC_NET$LUT$17848",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315134": {
+      "driver": "$PACKER_VCC_NET$LUT$17850",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315172": {
+      "driver": "$PACKER_VCC_NET$LUT$17888",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315174": {
+      "driver": "$PACKER_VCC_NET$LUT$17890",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315184": {
+      "driver": "$PACKER_VCC_NET$LUT$17900",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315196": {
+      "driver": "$PACKER_VCC_NET$LUT$17912",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315230": {
+      "driver": "$PACKER_VCC_NET$LUT$17946",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315240": {
+      "driver": "$PACKER_VCC_NET$LUT$17956",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315242": {
+      "driver": "$PACKER_VCC_NET$LUT$17958",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315244": {
+      "driver": "$PACKER_VCC_NET$LUT$17960",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315258": {
+      "driver": "$PACKER_VCC_NET$LUT$17974",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315276": {
+      "driver": "$PACKER_VCC_NET$LUT$17992",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315278": {
+      "driver": "$PACKER_VCC_NET$LUT$17994",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    },
+    "315280": {
+      "driver": "$PACKER_VCC_NET$LUT$17996",
+      "original_type": "LUT1",
+      "init": 2,
+      "inputs": [
+        1
+      ],
+      "constant": 1
+    }
+  },
+  "expected_unrouted_dontcare_count": 26,
+  "local_constant_luts_added": 2,
+  "route_log_sha256": "b4ae5ac7b452b96dde474ac946253b074c0abac1a1c9874ca88ff786ba44ac6b",
+  "placed_json_sha256": "4e688aea30a6f9f06d718b0b2687a8a43e4189f9523cc9a3ef3e8fd152ab70b7"
+}

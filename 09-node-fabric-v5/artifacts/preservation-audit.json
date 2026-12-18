@@ -1,0 +1,6 @@
+{
+  "prior_version": "stream-control-v4",
+  "files": 90,
+  "all_sha256_equal": true,
+  "backup": "\\\\<NAS>\\share\\FPGA\\backups\\before-node-v5-20261027-004129\\stream-control-v4"
+}

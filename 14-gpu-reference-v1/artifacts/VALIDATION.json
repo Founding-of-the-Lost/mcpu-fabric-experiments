@@ -1,0 +1,25 @@
+{
+    "scope":  "Actual RTX 3080 Ti execution, software state-comparison oracle only; not RTL validation",
+    "sizes":  [
+                  1,
+                  257,
+                  65537,
+                  1048576,
+                  4194304
+              ],
+    "incorrect_gpu_kernel_rejected":  true,
+    "change_percent":  [
+                           0,
+                           1,
+                           50,
+                           100
+                       ],
+    "total_record_comparisons":  21234700,
+    "source_sha256":  {
+                          "Cargo.toml":  "e6119059612c25b807ba62187ee73b93a37e5da33554b4b15ca08d6ae55d8fd3",
+                          "src\\compare.ptx":  "8ea8373d5f03b84c3f113c6bff92825679101629622af6188f6600c5893fc33a",
+                          "src\\main.rs":  "fc17fc64e944e3d2794adb1d0b3c66f4976121baa507d3a088c85b5ccb5fb5e4",
+                          "artifacts\\mcpu-gpu-reference.exe":  "7a25338a8051f1061548f264f275c370f0cc31518a60e7675e9090507eb130e6",
+                          "Cargo.lock":  "0c05bcc9b3258caa9131257c3271aaed55436819c4dd2f00c8bb0b9870b431a1"
+                      }
+}

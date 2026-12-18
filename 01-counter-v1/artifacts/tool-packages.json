@@ -1,0 +1,30 @@
+{
+    "definitions": {
+        "version": "2026.09.17",
+        "platform": "linux-x86-64",
+        "loaded-by": "1.6.0",
+        "loaded-at": "2026-10-26-01-38",
+        "loaded-from": "https://github.com/fpgawars/apio-definitions/releases/download/2026-09-17/apio-definitions-20260917.tgz"
+    },
+    "openxc7": {
+        "version": "2026.09.24",
+        "platform": "linux-x86-64",
+        "loaded-by": "1.6.0",
+        "loaded-at": "2026-10-26-01-38",
+        "loaded-from": "https://github.com/fpgawars/tools-openxc7/releases/download/2026-09-24/apio-openxc7-linux-x86-64-20260924.tgz"
+    },
+    "oss-cad-suite": {
+        "version": "2026.09.15",
+        "platform": "linux-x86-64",
+        "loaded-by": "1.6.0",
+        "loaded-at": "2026-10-26-01-39",
+        "loaded-from": "https://github.com/fpgawars/tools-oss-cad-suite/releases/download/2026-09-15/apio-oss-cad-suite-linux-x86-64-20260915.tgz"
+    },
+    "verible": {
+        "version": "2026.09.20",
+        "platform": "linux-x86-64",
+        "loaded-by": "1.6.0",
+        "loaded-at": "2026-10-26-01-39",
+        "loaded-from": "https://github.com/fpgawars/tools-verible/releases/download/2026-09-20/apio-verible-linux-x86-64-20260920.tgz"
+    }
+}

@@ -1,0 +1,3 @@
+help read_saif
+help set_operating_conditions
+help report_switching_activity

@@ -1,0 +1,37 @@
+{
+  "status": "FINAL_EVIDENCE_PASS",
+  "utc": "2026-10-28T01:20:01.360852+00:00",
+  "bitstream_sha256": "b7e3d9e2985d2c87d5bcf908ba3d1c621f8fa6373b73fd16131a4e308e7cd57e",
+  "host_sha256": "8543da5a3ca30dd339c69d00882b107dd63ea3a498fff257601ee5bdc1099c40",
+  "client_sha256": "741a1dfadc5875b859582fdf3088994bd132e483fb85da28f0b7662271322d18",
+  "v6_original_and_backup_files_verified": 225,
+  "baseline_original_logic_unchanged": true,
+  "physical_request_pairs": 18953,
+  "new_v6_baseline_request_pairs": 4839,
+  "matched_cases": 19,
+  "measured_pairs": 57,
+  "client_exact_frames": 100,
+  "programming_startup_high": true,
+  "programming_scope": "Volatile JTAG only; no flash commands",
+  "final_device_state": "Reset, state fields zero, queue empty",
+  "timing": {
+    "engine.clk": {
+      "achieved": 58.24,
+      "constraint": 50.0
+    }
+  },
+  "core_tests": 14,
+  "unsafe_mutants_detected": 12,
+  "simulator_scope": "XSim full6028 and max65535 memory stress; Icarus bounded6028 cap2048 and max65535 memory stress; primary/legacy/safety/differential in both",
+  "source_manifest_sha256": "2b81d534f4b57949bddb8f550f463684889022b03e51def4df7ee4a0cce18b22",
+  "physical_results_sha256": "a7fa74038132fcae36ca7daa5a4c713b136754e63c36c3491268eddd40a2da99",
+  "report_sha256": "c708d18f1fbf57135147da76cf53b58c215191fee93cb7d5d835780eb08d16cb",
+  "limitations": [
+    "Kernel timing excludes UART/loading/configuration",
+    "Nominal50MHz oscillator uncalibrated",
+    "No CPU-offload application or power measurement",
+    "No external DDR/PCIe bandwidth test",
+    "Partial pipeline still four active clocks per subsequent row",
+    "Functional campaigns are not a universal proof"
+  ]
+}

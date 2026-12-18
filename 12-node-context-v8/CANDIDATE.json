@@ -1,0 +1,7 @@
+{
+  "candidate": 11,
+  "parent_candidate": 10,
+  "parent_sha256": "9ce749a6c9b94ec7ded79cfad7ce261dfa5c3463221d22986ff40cc353979345",
+  "source_sha256": "96d51bfbc372d44a036d76aba01041e2b342853e555ddf4abe0eba7a509c375b",
+  "scope": "Select source mode once per RUN, replacing per-cycle state decode on measured20.1ns path. Retains registered statistics, same interface and cycle counts. Experiment only."
+}

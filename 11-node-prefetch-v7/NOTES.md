@@ -1,0 +1,17 @@
+# Node-prefetch v7: programmed and verified
+
+V7 overlaps next-row memory reads with current processing. Actual Kintex-7 tests show **1.488x faster dense 32-bank processing** and **1.665x faster 2,048-row sparse-memory processing** than v6. The standalone lossless client returns 100 correct frames in 402 kernel clocks instead of 600, with the same six queue stops. All 16 programmable nodes and 32 banks (128 KiB) remain available. All 19 matched benchmark cases are unchanged or faster.
+
+See [results and limitations](RESULTS.md), [measured plot](artifacts/memory-speedup.svg), [machine-readable results](artifacts/results.json), [per-case CSV](artifacts/comparisons.csv), [wire and worker contract](PROTOCOL.md), and [design decisions](DESIGN.md).
+
+V7 is loaded through volatile JTAG; flash was not written. The final reset/query leaves clear state and an empty queue. Bit SHA256: `b7e3d9e2985d2c87d5bcf908ba3d1c621f8fa6373b73fd16131a4e308e7cd57e`. Final routed estimate 58.24 MHz meets the unchanged nominal 50 MHz clock. Three reviewed pins only: G22 clock, B20 UART RX, C22 UART TX.
+
+This is partial pipelining: a subsequent active row takes four kernel clocks, not one. UART/loading/configuration are outside kernel timing. External DDR/PCIe/storage throughput, power and whole-application CPU-offload benefit are unmeasured. The framework still requires serialized tracked memory updates; it has no concurrent external-writer adapter.
+
+Verification includes 18,953 recorded v7 request/reply pairs, 100 independently checked client frames, 4,839 new actual v6 baseline packets, 19 cases / 57 measured mode pairs,dual simulators,maximum 65,535-tick memory jobs,full RAM testing and 12 detected unsafe mutations. Full 6,028-command benchmark runs in XSim; Icarus uses a 6,028-command counterpart with long jobs capped at 2,048, plus separate maximum-length memory stress. No universal correctness proof is claimed.
+
+The complete 225-file v6 project was backed up and verified unchanged. [Backup details](BACKUP.json) and [preservation check](artifacts/PRESERVATION.json) record the paths. Candidate1/2 missed timing at placement and were never programmed; their source/netlist/partial logs are archived under artifacts/. Interrupted runs are marked inconclusive. The accepted candidate3 has complete source-bound gates and physical evidence.
+
+Use `artifacts/mcpu-node-fabric.exe` and `artifacts/lossless.exe`. Copy binaries to a local Windows directory before running; network EXE execution previously stalled. Example: `mcpu-node-fabric.exe --run PATH\examples\prefetch-memory.mcpu COM5 LOCAL-RAW.jsonl`. This resets/configures the loaded image and checks every reply against the reference model. `--bench-hardware COM5 LOCAL-RAW.jsonl` runs the full benchmark. The production Client example checks frame values without executing Model.apply.
+
+`build.sh` records the open Yosys/nextpnr/prjxray flow with explicit 50 MHz timing gate. Vivado2025.2 supplies XSim and JTAG. External tools/device database are not vendored. Scripts use the documented Windows stage and /opt/mcpu-prefetch-v7 build paths. `tools/verify-all.sh` and `tools/run-xsim*.ps1` reproduce simulator checks; mutation scripts reject deliberately broken variants. `tools/verify_build.py` binds the bit/netlist/source/host/fixtures; `tools/summarize_results.py` revalidates saved physical results against ../node-speed-v6. Review [WORKING.md](WORKING.md) for final paths/status. Final evidence is in artifacts/VERIFIED.json and FILE-SHA256SUMS.

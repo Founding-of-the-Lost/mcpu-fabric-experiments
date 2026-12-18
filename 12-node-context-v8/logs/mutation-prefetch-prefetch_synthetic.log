@@ -1,0 +1,2 @@
+FATAL: /opt/mcpu-context-v8-candidate11/tests/tb_prefetch.sv:18: oracle mismatch command=4294
+       Time: 1068620000  Scope: tb_prefetch

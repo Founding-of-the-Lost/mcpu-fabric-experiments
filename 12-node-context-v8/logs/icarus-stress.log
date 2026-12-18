@@ -1,0 +1,4 @@
+TICK_CLOCK_PASS command=18 ticks=65535 clocks=262143
+TICK_CLOCK_PASS command=245 ticks=65535 clocks=196737
+ALL_NODE_STRESS_PASS commands=263
+/opt/mcpu-c11-check-cache/ff82337f124a605f1af6deb563e6f52ac1808b2c1bd1197c32d284458efaa2d2/tests/tb_stress.sv:26: $finish called at 9325220000 (1ps)

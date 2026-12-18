@@ -1,0 +1,63 @@
+{
+  "phase": "FINITE_PHYSICAL_TRACE_AUDITS_PASS",
+  "scope": "Finite on-chip campaigns plus matched component-kernel/RAM audits; not whole-system speedup, energy, DDR, PCIe, or exhaustive correctness",
+  "reply_only": {
+    "lossless-client-results.log": {
+      "frames": 100,
+      "scope": "Saved reply-only frames; no request-identity claim",
+      "sha256": "ba4312bf887ec74f80776f6a4288ca3a06ef2357174311fcc4bfb94f51c11101"
+    },
+    "contexts-client-results.log": {
+      "frames": 137,
+      "scope": "Saved reply-only frames; no request-identity claim",
+      "sha256": "bb40f8c476729c9c8217ca84ae2c9a2fa7541eb1a31ef3ff2a24c4c62b38344d"
+    }
+  },
+  "packet_counts": {
+    "counter-transition-smoke-raw.jsonl": 1281,
+    "primary-raw.jsonl": 1599,
+    "legacy-raw.jsonl": 1599,
+    "benchmark-raw.jsonl": 6028,
+    "context-adversarial-raw.jsonl": 1426,
+    "context-safety-raw.jsonl": 1089,
+    "context-benchmark-raw.jsonl": 6996,
+    "context-dense64-raw.jsonl": 157,
+    "context-routing-raw.jsonl": 3378,
+    "context-stress-raw.jsonl": 159,
+    "context-notifications-raw.jsonl": 304,
+    "memory-self-test-raw.jsonl": 808,
+    "routing-sweep-raw.jsonl": 4042,
+    "backpressure-resume-raw.jsonl": 316,
+    "sensor-filter-raw.jsonl": 22,
+    "feedback-timer-raw.jsonl": 22,
+    "memory-preparation-raw.jsonl": 36,
+    "prefetch-stop-safety-raw.jsonl": 259,
+    "cleanup-raw.jsonl": 3,
+    "memory-self-test-client-results.log": 787
+  },
+  "total_packets": 30311,
+  "raw_sha256": {
+    "counter-transition-smoke-raw.jsonl": "ff26822b706abfdbb2c863c2d2c6b7a9a376ac6bde0a662761a02fa1f7906deb",
+    "primary-raw.jsonl": "f7f7cf6fcaa8b265f0dde366621f141bdbb61fc7712c7113ffa7d3579769353c",
+    "legacy-raw.jsonl": "cb29c380c9d61b2b81d148cb3fd53ddafed1c902b7d3645448a63d89a2759358",
+    "benchmark-raw.jsonl": "ff538b297117ada06b30ccd7efb60b84306da1a0d68f25da315901319828800c",
+    "context-adversarial-raw.jsonl": "5bbe0201468745621ce31c89ffaccdda5d79a7895d481fab4b0d61c3d7020b71",
+    "context-safety-raw.jsonl": "0a6985ddc3af0dafae7ccc8db807a595c225615873108ad05e4a046190883505",
+    "context-benchmark-raw.jsonl": "2eaffff17d5bba47b62ce8dddf5e9401ca6f76ccc6258c0ad103bb301fbc460d",
+    "context-dense64-raw.jsonl": "d3289d226c28358847fce9f25c94316c21b0d297a20cd7cd8cc9e61b1c1512d4",
+    "context-routing-raw.jsonl": "4315885c00da758ef059ae84ff776840d217549c5494c87b66a4545721517d77",
+    "context-stress-raw.jsonl": "0417e240f541ea0f0694dadfa2c458007852b70f4a77b6facdb1b69692a3627c",
+    "context-notifications-raw.jsonl": "c74f3c40b7e9cbf456aed91eb9f6ef8139c6c69f0a18c94653d891aa93602ca3",
+    "memory-self-test-raw.jsonl": "e83d01e212444d2563f0af5ca1edfd49fa915e218e9fca3aef9f20b28d056682",
+    "routing-sweep-raw.jsonl": "f72bbac99fe306687199f3b4c5cb1089378c9c645a1d43ff494a4fa586499880",
+    "backpressure-resume-raw.jsonl": "87ade633fdbb483a352ab22a815e5e8b9ad53d389b866a6562bf0c9756ed09c0",
+    "sensor-filter-raw.jsonl": "bfc1485619811880ddf1a8e4f738b0b0ac3c852c5f90818bb6dae544bf915aeb",
+    "feedback-timer-raw.jsonl": "9619fa9870c622c73810e091a7e7045369162f4811c4fc89e7c098a1521fb721",
+    "memory-preparation-raw.jsonl": "4e618d5e050037a04eeb359335eb562873b73365e37b8cb7db7a27def35c29ef",
+    "prefetch-stop-safety-raw.jsonl": "8d395201039b432dca56eeb8cae086b6d69f39ae2f9d0ab8b2de88fde169ccd8",
+    "cleanup-raw.jsonl": "1cb9df9f122684485428161b0ea4a30f4e2d8450d900ff8057a34aea4622f335",
+    "memory-self-test-client-results.log": "c173b1f8d51976ae2e13a11beaf0c99cbf0c6cc0a166fa9d600076d44c06a638"
+  },
+  "bitstream_sha256": "4e6f30bc4d99197d231fc1b78d8afa2c5a25b0feae33d018a9e608731873e44f",
+  "utc": "2026-10-28T19:49:32.449525+00:00"
+}

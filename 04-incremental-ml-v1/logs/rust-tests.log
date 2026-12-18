@@ -1,0 +1,20 @@
+﻿cargo.exe :    Compiling mcpu-ml-check v0.1.0 (C:\Users\user\AppData\Local\Temp\mcpu-ml-v1\host)
+At line:2 char:272
++ ... or=ld.lld'; & 'C:\Users\user\.cargo\bin\cargo.exe' +1.78.0-x86_64-pc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (   Compiling mc...cpu-ml-v1\host):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    Finished `release` profile [optimized] target(s) in 0.55s
+     Running unittests src\main.rs 
+(Users\user\AppData\Local\Temp\mcpu-ml-v1\host\target\release\deps\mcpu_ml_check-396acbf1701bbf4d.exe)
+
+running 5 tests
+test hardware::tests::standard_crc_vector ... ok
+test tests::first_zero_frame_computes_bias_activations ... ok
+test tests::tie_break_chooses_first ... ok
+test tests::transitions_clipping_negative_deltas_and_cache ... ok
+test tests::deterministic_dense_stress ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

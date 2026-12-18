@@ -1,0 +1,343 @@
+{
+  "resources": {
+    "banked_v2": {
+      "registers": 12782,
+      "luts": 18696,
+      "carry4": 2072,
+      "dsp": 101,
+      "bram36": 32,
+      "bufg": 1
+    },
+    "dirty_v3": {
+      "registers": 15730,
+      "luts": 20009,
+      "carry4": 2097,
+      "dsp": 101,
+      "bram36": 32,
+      "bufg": 1
+    }
+  },
+  "read_ports": [
+    {
+      "cell": "engine.banks[0].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[0].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[10].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[10].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[11].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[11].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[12].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[12].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[13].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[13].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[14].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[14].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[15].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[15].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[16].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[16].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[17].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[17].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[18].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[18].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[19].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[19].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[1].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[1].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[20].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[20].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[21].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[21].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[22].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[22].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[23].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[23].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[24].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[24].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[25].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[25].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[26].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[26].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[27].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[27].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[28].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[28].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[29].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[29].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[2].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[2].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[30].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[30].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[31].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[31].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[3].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[3].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[4].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[4].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[5].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[5].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[6].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[6].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[7].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[7].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[8].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[8].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    },
+    {
+      "cell": "engine.banks[9].lane.words.0.0",
+      "read_width": 18,
+      "read_enable_aliases": [
+        "engine.banks[9].lane.read_enable"
+      ],
+      "write_enable_port_clock_enable": [
+        "1"
+      ]
+    }
+  ],
+  "scope": "mapped primitive enables and resource counts; not power measurements"
+}

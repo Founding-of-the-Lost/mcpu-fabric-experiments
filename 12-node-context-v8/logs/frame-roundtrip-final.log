@@ -1,0 +1,8 @@
+{
+  "scope": "Configuration frame-word round trip only; excludes frame ECC bits word50[12:0], not FPGA logical equivalence or physical readback",
+  "verified": true,
+  "frames": 27850,
+  "words_compared": 2812850,
+  "decoded_one_bits": 3320888,
+  "deliberate_bit_change_detected": true
+}

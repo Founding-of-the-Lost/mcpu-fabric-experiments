@@ -1,0 +1,9 @@
+# Completed v5 checkpoint
+
+V5 is volatile-programmed and physically verified. No pending implementation or required verification work for this declared bounded core. Source/contract/results are authoritative in this folder; WindowsTEMP/mcpu-node-v5 and Linux /opt/mcpu-node-v5-final are build caches. Older /opt/mcpu-node-v5 and failed34/48MHz archives are historical, never final images.
+
+Final bit SHA256 b80e6de8dc25536535a039ba725c634b5a29a99bede0b9c2b88c076556bc6975, route50.75MHz>=50, startupHIGH, no flash writes. Six configurations and reusable client application pass.6301complete raw request/reply records including cleanup,100extra independently checked client frames,140153completed logical ticks. Primary1598commands/87tickcommands/8719ticks,12rejected-state-preservation cases,15ops. Same-image controls16vs65536,272vs1024,47vs1024scheduledcaptures; fixed6clocks/tick unchanged, NOT speed/energy ratios. Source/hash/protocol/queue/cursor checks and all tests passed; see RESULTS.md.
+
+Bothsimulators1598fixtures/1596enginecommands/91elapsedassertions; bothmaxstress263; UART33; fullRAM65536clear+131072patternwrites/readchecks; routing4042; resume316;3mutantsdetected;10Rusttests/fmt/strictClippy. Source/host/fixtures/bit bound by PREPROGRAM-VERIFIED.json and final inventory. All90v4files+backup untouched, originalSlicedWhale untouched. Only clock and UART pins driven.
+
+Core contract16nodes32bit,32banks128KiB,50sources15ops,one-tickedges,atomiccommit,16framequeue. COMMITnewactivationinvalidatescachesincludingaccumulators. Native Client API and .mcpu scripts; queuecursor enableslosslessautomaticresume. ABI8/MCN5,160bytedebugreply. No concurrentliveperipheralingress/DDR/GPIO/DMAadapter, no wallclocktimer/infinitebackgroundscheduler or universalmesh. No newCPUbenchmark or FPGAwatts; no general speed/powerclaim. Failedtiming/testharness/logcollisionpreserved and explained. Finaldocs/inventory complete.

@@ -1,0 +1,3 @@
+TRANSPORT_PASS mode=0 cycles=1028276 crc=92f7
+TRANSPORT_PASS mode=1 cycles=191984 crc=abb4
+../tests/tb_transport.sv:29: $finish called at 36530960000 (1ps)

@@ -1,0 +1,42 @@
+PHYSICAL_BEGIN counter-transition-smoke
+SCRIPT_PASS commands=1281
+PHYSICAL_BEGIN primary
+CAMPAIGN_PASS commands=1599
+PHYSICAL_BEGIN legacy
+CAMPAIGN_PASS commands=1599
+PHYSICAL_BEGIN benchmark
+BENCH_PHYSICAL_PASS commands=6028
+PHYSICAL_BEGIN context-adversarial
+CONTEXT_ADVERSARIAL_PHYSICAL_PASS commands=1426
+PHYSICAL_BEGIN context-safety
+SCRIPT_PASS commands=1089
+PHYSICAL_BEGIN context-benchmark
+SCRIPT_PASS commands=6996
+PHYSICAL_BEGIN context-dense64
+SCRIPT_PASS commands=157
+PHYSICAL_BEGIN context-routing
+SCRIPT_PASS commands=3378
+PHYSICAL_BEGIN context-stress
+SCRIPT_PASS commands=159
+PHYSICAL_BEGIN context-notifications
+SCRIPT_PASS commands=304
+PHYSICAL_BEGIN memory-self-test
+SCRIPT_PASS commands=808
+PHYSICAL_BEGIN routing-sweep
+SCRIPT_PASS commands=4042
+PHYSICAL_BEGIN backpressure-resume
+SCRIPT_PASS commands=316
+PHYSICAL_BEGIN sensor-filter
+SCRIPT_PASS commands=22
+PHYSICAL_BEGIN feedback-timer
+SCRIPT_PASS commands=22
+PHYSICAL_BEGIN memory-preparation
+SCRIPT_PASS commands=36
+PHYSICAL_BEGIN prefetch-stop-safety
+SCRIPT_PASS commands=259
+CLIENT_LOSSLESS_PASS frames=100 ticks=100 queue_stops=6 cursor=1700
+CONTEXT_CLIENT_PASS frames=137 stops=8 cursor=280 next_context=0 cycles=173
+MEMORY_CLIENT_PASS word_checks=262144 injected=64 detected=64 recovered=64 frames=148 cycles=164078
+PHYSICAL_BEGIN cleanup
+SCRIPT_PASS commands=3
+ALL_V8_PHYSICAL_COMMAND_CAMPAIGNS_PASS

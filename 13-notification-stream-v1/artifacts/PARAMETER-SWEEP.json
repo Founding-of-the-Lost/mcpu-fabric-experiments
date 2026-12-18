@@ -1,0 +1,168 @@
+{
+  "scope": "Icarus simulation against independently generated deque vectors",
+  "source_sha256": "75c376bdc7971a972e308dffc0f151de3c17a92bc9f738f20303186038954c3c",
+  "cases": [
+    {
+      "depth": 2,
+      "seed": 1,
+      "cycles": 20012,
+      "accepted": 9126,
+      "delivered": 9097,
+      "reset_discards": 29,
+      "vector_sha256": "7f4e1f21d7269d947606f82f8e31d8c219e1a163d78502dd93aae4f42b97e847"
+    },
+    {
+      "depth": 2,
+      "seed": 1296257109,
+      "cycles": 20012,
+      "accepted": 9198,
+      "delivered": 9167,
+      "reset_discards": 31,
+      "vector_sha256": "9007633c932f1eee9b4654fdd6f60417a4ac0d5624abd615dac05d0a28db87c5"
+    },
+    {
+      "depth": 2,
+      "seed": 3735928559,
+      "cycles": 20010,
+      "accepted": 9234,
+      "delivered": 9204,
+      "reset_discards": 30,
+      "vector_sha256": "c59f5faa2a7e40027e83943c8635f63d82537417e672a5912b28a3d09a4351be"
+    },
+    {
+      "depth": 4,
+      "seed": 1,
+      "cycles": 20019,
+      "accepted": 9378,
+      "delivered": 9314,
+      "reset_discards": 64,
+      "vector_sha256": "29d5b6729974131c0da3514bc059ea4cf8a075dfb674dd55f8d929a0c88f6deb"
+    },
+    {
+      "depth": 4,
+      "seed": 1296257109,
+      "cycles": 20021,
+      "accepted": 9457,
+      "delivered": 9391,
+      "reset_discards": 66,
+      "vector_sha256": "a7c213e5599cc8fbe508c019870708123108ebaeda024c0411f1502878b886c6"
+    },
+    {
+      "depth": 4,
+      "seed": 3735928559,
+      "cycles": 20021,
+      "accepted": 9520,
+      "delivered": 9456,
+      "reset_discards": 64,
+      "vector_sha256": "8a4f7ab6b7ac2c905df9741a337818e96c58a6a3dfac53a837e4ff6aec2767d6"
+    },
+    {
+      "depth": 8,
+      "seed": 1,
+      "cycles": 20040,
+      "accepted": 9613,
+      "delivered": 9465,
+      "reset_discards": 148,
+      "vector_sha256": "15af34908f8b960ad2131b26331c3883bf1489f4c4298c50ec6816e199c78c4a"
+    },
+    {
+      "depth": 8,
+      "seed": 1296257109,
+      "cycles": 20041,
+      "accepted": 9651,
+      "delivered": 9508,
+      "reset_discards": 143,
+      "vector_sha256": "c2de620e832758393c2974e30561bb3dbe084508110f123b3f820e75f849c894"
+    },
+    {
+      "depth": 8,
+      "seed": 3735928559,
+      "cycles": 20034,
+      "accepted": 9800,
+      "delivered": 9655,
+      "reset_discards": 145,
+      "vector_sha256": "2df228c2de310995c898f6f2c6ca005a25f3ae22ed021b49fc42a1e8780ba9e6"
+    },
+    {
+      "depth": 16,
+      "seed": 1,
+      "cycles": 20069,
+      "accepted": 9799,
+      "delivered": 9484,
+      "reset_discards": 315,
+      "vector_sha256": "f797c74263cd13da5ab21b8e763939d652ec438085fac6eeed23e1903fa17066"
+    },
+    {
+      "depth": 16,
+      "seed": 1296257109,
+      "cycles": 20076,
+      "accepted": 9893,
+      "delivered": 9593,
+      "reset_discards": 300,
+      "vector_sha256": "e7c49ea13d09b8060080f79908c96a04ab63497d2d7404c5e946f8c008e2ae94"
+    },
+    {
+      "depth": 16,
+      "seed": 3735928559,
+      "cycles": 20070,
+      "accepted": 9973,
+      "delivered": 9672,
+      "reset_discards": 301,
+      "vector_sha256": "947fc0e074776b89c0b714bd258814bba73b9c171efbeed733333c656a29bd94"
+    },
+    {
+      "depth": 32,
+      "seed": 1,
+      "cycles": 20134,
+      "accepted": 10188,
+      "delivered": 9571,
+      "reset_discards": 617,
+      "vector_sha256": "baa85f831e03187582d9667a2a43566eff95e8be8efa8cc3d1bd79e381f26580"
+    },
+    {
+      "depth": 32,
+      "seed": 1296257109,
+      "cycles": 20137,
+      "accepted": 10241,
+      "delivered": 9619,
+      "reset_discards": 622,
+      "vector_sha256": "379d621b4d33ceada6752c45b7751328c6d74aab2113d4ac61ecb38218778c72"
+    },
+    {
+      "depth": 32,
+      "seed": 3735928559,
+      "cycles": 20132,
+      "accepted": 10355,
+      "delivered": 9736,
+      "reset_discards": 619,
+      "vector_sha256": "9a5618fab703cac0c8d24fa0f20efcde91f1ee5747bb2db88010e0213c37d903"
+    },
+    {
+      "depth": 64,
+      "seed": 1,
+      "cycles": 20265,
+      "accepted": 10905,
+      "delivered": 9646,
+      "reset_discards": 1259,
+      "vector_sha256": "5c34e28aad6167f208ad057966897cd4a605079fe282eec390fb30668e689d8c"
+    },
+    {
+      "depth": 64,
+      "seed": 1296257109,
+      "cycles": 20270,
+      "accepted": 10970,
+      "delivered": 9702,
+      "reset_discards": 1268,
+      "vector_sha256": "68baa0ffe9c7d894d93448c8902a7901754179843604b9598c198ee48ea90577"
+    },
+    {
+      "depth": 64,
+      "seed": 3735928559,
+      "cycles": 20262,
+      "accepted": 11059,
+      "delivered": 9804,
+      "reset_discards": 1255,
+      "vector_sha256": "0cb8b3d05163308ae15c96839820d647171cf21baf885c382a72ac2c605d87e7"
+    }
+  ]
+}

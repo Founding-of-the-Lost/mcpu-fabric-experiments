@@ -1,0 +1,23 @@
+# Stream-control v4: pipelined retained-state snapshots
+
+Completed and physically tested; v4 is now loaded through volatile JTAG. See [results](RESULTS.md) and [optimized CPU comparison](CPU-COMPARISON.md). Before work,107v3 files were copied and hash-verified in ../backups/before-stream-v4-20261026-222812. All prior experiments/papers are preserved.
+
+The next bottleneck is addressed directly: v3 uses three clocks per32-value snapshot beat. V4 overlaps memory reads, candidate/old-value capture, and update/writeback. Snapshot rows are unique and ordered within each frame; each lane now captures its old value and the controller carries write-address metadata alongside the data. The first two pipeline clocks fill stages, then one32-value beat completes every clock; the final two stages drain before publication. Arbitrary/repeated-address inputs and atomic CPU writes retain the three-clock path. No arbitrary-address pipeline or hazard-free crossbar is claimed.
+
+Existing dirty-bank dependency updates, cached statistics, clock enables, lane-validity masks, runtime maps/thresholds/rules and exact publications are preserved. Snapshot input order within each bank is unchanged. A slow-schedule control permits matching identical inputs/state/events on the same image. The RAM still has one shared synchronous read expression and one explicit write expression, avoiding accidental distributed/two-write-port inference. No added RAM capacity, external memory, PCIe or GPIO interface.
+
+The independent full-memory checker is also pipelined, not disabled: it reads every row of every bank once, accumulates the prior synchronous read, and drains the final word before comparison. Fast checking costs ROWS+2=2050clocks/frame; slow diagnostic checking retains4098clocks. Source/kernel timing and verification timing remain separate. Cold clearing and UART reporting remain outside both kernel counts; complete job latency must include them.
+
+## Version7/MCP4 contract changes
+
+Same24-byte CRC commands/640-byte CRC snapshots as v3, with version07 and magicMCP4. RUN bit4 selects the legacy source/checker schedule and is permitted only with snapshot bit1. Bits0full-bank-rebuild,1snapshot,2deliberatefault,3ungated enables remain. Unknown flags/combinations fail closed. Internal command validation remains registered before dispatch.
+
+Fast snapshot compute clocks/frame=beats+2+17+number_of_reduced_banks. Slow snapshots and addressed inputs=3*beats+17+number_of_reduced_banks. Verification clocks/frame=2050normally,4098with slow-snapshot bit4. All cells are checked in both schedules. Non-RUN configuration/manual-write checks use the fast checker; published verification counters remain scoped to RUN. Gated compute RAM reads equal accepted values; ungated reads=32*compute_clocks. Other data/operators/ABI fields match v3. Default beats0means2048rows; active mask0meansall32. No change to nominal50MHz external clock or reviewed clock/UART pins.
+
+## Validation plan and scope
+
+The host reference recomputes region-first from raw memory. Fixtures include pipeline fill/drain lengths1,2,3,unaligned17,and2047/2048row tails; complete/one-high-bank/alternating-bank validity masks; dense/extreme/repeated-pattern inputs; fast/slow matching; raw reads of last-written and next rows; complete bijective/random/bank-boundary memory audit; maximum128-frame runs; invalid newflag combinations and deliberate fault detection. SevenRustunit tests cover state/counter and validation contracts, with fmt/strictClippy. Both independent RTL simulators and final routing gate must pass before volatile programming. No flash writes.
+
+Reported gains must distinguish compute, compute+checker, and UART-inclusive latency. CPU comparison will use the efficient bank-factorized/chunk-skipping/full-recompute/packed-input candidates; matching functional results are required. Earlier CPU power telemetry and missing FPGA-current measurement remain limitations; this revision does not demonstrate an energy advantage. New pipeline activity may change instantaneous power. No new wattage is inferred from cycles or enable counts.
+
+Original Rust/Verilog; offline analysis/test workers only. Distribution licensing remains undecided. Linux final candidate /opt/mcpu-stream-v4-verify; Windows staging TEMP/mcpu-stream-v4. Historical input-only pipeline build /opt/mcpu-stream-v4 is superseded for the final candidate and must not be confused with its updated checker/timing equations.

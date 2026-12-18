@@ -1,0 +1,3 @@
+TICK_CLOCK_PASS command=149 ticks=64 clocks=71
+FATAL: /opt/mcpu-context-v8-candidate11/tests/tb_contexts.sv:10: FIFO credit overflow
+       Time: 188250000  Scope: tb_contexts

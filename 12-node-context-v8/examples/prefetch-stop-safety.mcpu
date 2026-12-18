@@ -1,0 +1,88 @@
+reset
+memory 0 0 1000
+memory 0 1 1011
+memory 0 2 1022
+memory 0 3 1033
+memory 0 4 1044
+memory 0 5 1055
+memory 0 6 1066
+memory 0 7 1077
+memory 0 8 1088
+memory 0 9 1099
+memory 0 10 1110
+memory 0 11 1121
+memory 0 12 1132
+memory 0 13 1143
+memory 0 14 1154
+memory 0 15 1165
+memory 0 16 1176
+memory 0 17 1187
+memory 0 18 1198
+memory 0 19 1209
+memory 0 20 1220
+memory 0 21 1231
+memory 0 22 1242
+memory 0 23 1253
+memory 0 24 1264
+memory 0 25 1275
+memory 0 26 1286
+memory 0 27 1297
+memory 0 28 1308
+memory 0 29 1319
+memory 0 30 1330
+memory 0 31 1341
+memory 1 0 1200
+memory 1 1 1211
+memory 1 2 1222
+memory 1 3 1233
+memory 1 4 1244
+memory 1 5 1255
+memory 1 6 1266
+memory 1 7 1277
+memory 1 8 1288
+memory 1 9 1299
+memory 1 10 1310
+memory 1 11 1321
+memory 1 12 1332
+memory 1 13 1343
+memory 1 14 1354
+memory 1 15 1365
+memory 1 16 1376
+memory 1 17 1387
+memory 1 18 1398
+memory 1 19 1409
+memory 1 20 1420
+memory 1 21 1431
+memory 1 22 1442
+memory 1 23 1453
+memory 1 24 1464
+memory 1 25 1475
+memory 1 26 1486
+memory 1 27 1497
+memory 1 28 1508
+memory 1 29 1519
+memory 1 30 1530
+memory 1 31 1541
+node 0 1 0 48 3 0xffffffff 0
+node 1 1 1 48 3 0xffffffff 0
+commit
+runpart 32 0 1 0 0 0
+drain
+tick 1 10 1 77 0
+runpart 32 0 1 0 0 0
+readmemory 0 0
+drain
+runpart 16 0 1 0 0 16
+drain
+runpart 32 0 1 0 0 0
+memory 0 16 49151
+drain
+runpart 16 0 1 0 0 16
+drain
+runpart 32 0 1 0 0 0
+commit
+drain
+runpart 16 0 1 0 0 16
+drain
+readnode 0
+readnode 1

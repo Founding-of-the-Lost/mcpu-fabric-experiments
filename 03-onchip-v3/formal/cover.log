@@ -1,0 +1,15 @@
+##   0:00:00  Solver: z3
+##   0:00:00  Checking cover reachability in step 0..
+##   0:00:00  Checking cover reachability in step 1..
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Reached cover statement in step 2 at mcpu_bank: bank_formal.v:67.2-67.36 ($cover$bank_formal.v:67$194)
+##   0:00:00  Checking cover reachability in step 2..
+##   0:00:00  Checking cover reachability in step 3..
+##   0:00:20  Reached cover statement in step 3 at mcpu_bank: bank_formal.v:69.2-69.76 ($cover$bank_formal.v:69$199)
+##   0:00:20  Checking cover reachability in step 3..
+##   0:00:23  Reached cover statement in step 3 at mcpu_bank: bank_formal.v:71.2-71.58 ($cover$bank_formal.v:71$207)
+##   0:00:23  Checking cover reachability in step 3..
+##   0:00:36  Reached cover statement in step 3 at mcpu_bank: bank_formal.v:70.2-70.80 ($cover$bank_formal.v:70$204)
+##   0:00:36  Checking cover reachability in step 3..
+##   0:00:45  Reached cover statement in step 3 at mcpu_bank: bank_formal.v:68.2-68.37 ($cover$bank_formal.v:68$196)
+##   0:00:45  Status: PASSED

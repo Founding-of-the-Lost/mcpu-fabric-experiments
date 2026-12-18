@@ -1,0 +1,33 @@
+{
+  "primitives": {
+    "LUT5": 17551,
+    "LUT2": 4055,
+    "LUT4": 12344,
+    "LUT6": 6463,
+    "LUT3": 4607,
+    "MUXF7": 3,
+    "INV": 143,
+    "CARRY4": 1248,
+    "BUFG": 1,
+    "FDRE": 19181,
+    "FDSE": 623,
+    "DSP48E1": 1,
+    "IBUF": 2,
+    "OBUF": 1,
+    "$scopeinfo": 3,
+    "RAMB36E1": 32,
+    "RAM32M": 100
+  },
+  "registers": 19804,
+  "luts": 45020,
+  "clock_domains": 1,
+  "ports": [
+    "clk50",
+    "uart_rx",
+    "uart_tx"
+  ],
+  "routing_warnings": 0,
+  "unclassified_warnings": [],
+  "scope": "Mapped counts and enables only; not routed slice occupancy or watts"
+}
+ALL_CLOCK_PORT_MEMORY_NODE_ENABLE_GATES_PASS

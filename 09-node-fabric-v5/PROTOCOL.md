@@ -1,0 +1,52 @@
+# v5 wire and worker contract
+
+Little-endian integers. UART1152008N1. One outstanding command; wait for the full reply before sending another. No native pointer or imported-code execution. Packet parsers reject unknown settings instead of silently interpreting them.
+
+Request24bytes: A5 5A at0..1, version8 at2, opcode3, sequence4, flags5, 16argumentbytes6..21, CRC16-CCITT-FALSE at22..23 (polynomial1021, initFFFF, no reflection, over bytes2..21).
+
+Reply160bytes: magicMCN5 at0..3, echoed sequence4/opcode5, status6, version8 at7. CRC over0..157 at158..159. Bytes143..157 must be zero. The fixed reply is an inspection/control envelope, not a variable-length compressed wire protocol. The publication mask identifies useful prepared data inside it.
+
+| Offset | Width | Meaning |
+| --- | --- | --- |
+| 8 | 4 | Completed logical epoch |
+| 12 | 4 | Active configuration generation |
+| 16 | 8 | Completed ticks since reset |
+| 24 | 8 | Node evaluations/captures |
+| 32 | 8 | Semantically redundant node visits |
+| 40 | 4 | Published frames, including diagnostic sink |
+| 44 | 1 | Queue occupancy, 0..16 |
+| 45 | 2 | Last successfully popped node mask |
+| 47 | 4 | Popped frame epoch |
+| 51 | 4 | Popped frame configuration generation |
+| 55 | 64 | Sixteen u32 popped values, node order; use only masked entries |
+| 119 | 4 | Last memory/node read value |
+| 123 | 8 | Tick execution clocks; six per completed tick |
+| 131 | 4 | Full-queue stop/blocked-command count |
+| 135 | 4 | Active memory-bank read mask |
+| 139 | 2 | Remaining ticks after last accepted run, including partial stop |
+| 141 | 2 | Next source-row offset for lossless resume, modulo2048 |
+
+Commands (argument offsets below refer to the16-byte argument area). All unused arguments and flags must be zero. Unknown fields fail closed.
+
+| Opcode | Action | Arguments |
+| --- | --- | --- |
+| 0 | Query | All zero |
+| 1 | Reset | All zero; clear128KiB RAM and all graph/queue state |
+| 2 | Stage node | id:u8 at0, op:u8 at1, sourceA:u8 at2, sourceB:u8 at3, nodeflags:u8 at4, mask:u32 at5, immediate:u32 at9 |
+| 3 | Stage memory window | bank:u8 at0, row:u16 at1; bank<32,row<2048 |
+| 4 | Commit | All zero; atomic shadow activation, retain outputs/memory/queued frames |
+| 5 | Write memory | bank:u8 at0,row:u16 at1,value:u16 at3 |
+| 6 | Read memory | bank:u8 at0,row:u16 at1 |
+| 7 | Execute ticks | count:u16 at0 (1..65535), step:u16 at2 (<2048), synthetic seed:u32 at4, synthetic shift:u8 at8 (<16), initial source-row offset:u16 at9 (<2048) |
+| 8 | Pop frame | All zero |
+| 9 | Read node | node:u8 at0 (<16) |
+
+Execute flags: bit0 diagnostic full evaluation, bit1 diagnostic sink, bit2 dense synthetic source, bit3 sparse synthetic source. Bits2and3 together are invalid. With neither, data come from retained memory. Dense value=(seed+bank*257+(upcoming_epoch>>shift)) modulo65536. Sparse changes only bank(upcoming_epoch AND31), retaining the other source registers. These modes are explicitly synthetic and not a measurement of UART/DDR/external input bandwidth.
+
+Statuses:0success,1badCRC,2badversion/metadata/opcode/arguments,3busytransport,4partialpackettimeout,5fullqueue,6emptypop. Status5may include committed ticks; it is not a rollback. Status1/2andemptypop do not mutate exposed engine state. A full queue can prevent the run from starting; in that case the previous remaining count is retained, and completed-tick counters reveal that no progress occurred. The client should drain before retrying rather than treating stale remaining/cursor as a new run result. Client.execute_lossless and CLI tick commands automatically drain and resume using the returned cursor; the low-level transact interface exposes partial runs. Serial bytes sent while waiting for a reply are unsupported, rather than a concurrent streaming channel.
+
+Within the engine, a non-reset command takes three request/validate/dispatch clocks plus its worker states. A tick command takes3+6*completed_ticks clocks in the standalone valid/ready harness. RAM reset takes2048clear clocks in addition to command dispatch. Memory read adds two worker clocks. Transport adds byte reception, CRC, serialization and implementation handshake clocks. The external oscillator is nominal50MHz and is not independently calibrated.
+
+The CLI takes integer-only .mcpu command files: node/window/memory/commit/tick/drain/query/readnode/reset as shown in examples/. It resets before --run, making a file reproducible; Client.transact is available for persistent dynamic sessions without resetting. Scripts are bounded configurations, not a compiler for arbitrary host expressions. Native control workers can be written in other languages by implementing this packet contract. No undocumented engine structures are required.
+
+Offline workers under tools/ read saved artifacts and emit reports; they do not contact or program the device. build.sh runs the pinned Yosys/openXC7 flow, and explicitly checks the routing JSON meets50MHz because router exit0alone does not guarantee timing. program_nodes.tcl is volatile-only and targets DigilentXXXXXXXXXXXX/xc7k325t_0. Run all gates and bind hashes first. The legacy board clock/UART constraints remain G22/B20/C22; no extra GPIO is driven.

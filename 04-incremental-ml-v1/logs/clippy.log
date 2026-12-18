@@ -1,0 +1,8 @@
+﻿cargo.exe :     Checking mcpu-ml-check v0.1.0 (C:\Users\user\AppData\Local\Temp\mcpu-ml-v1\host)
+At line:2 char:105
++ ... cpu-ml-v1'; & 'C:\Users\user\.cargo\bin\cargo.exe' clippy --manifest ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (    Checking mc...cpu-ml-v1\host):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.30s

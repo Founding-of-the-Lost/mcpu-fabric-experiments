@@ -1,0 +1,32 @@
+[
+  {
+    "name": "no_valid_bit",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "delayed_empty_handoff",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "overwrite_full_queue",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "reject_full_replacement",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "pop_while_stalled",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "ignore_retained_word",
+    "detected": true,
+    "returncode": 1
+  }
+]

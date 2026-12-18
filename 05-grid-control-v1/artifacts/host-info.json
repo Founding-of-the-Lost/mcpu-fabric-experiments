@@ -1,0 +1,16 @@
+﻿{
+    "cpu":  "Intel(R) Core(TM) i7-14700",
+    "cores":  20,
+    "logical_processors":  28,
+    "os":  "Microsoft Windows 11 Pro",
+    "os_version":  "10.0.26300",
+    "compiler":  "Rust 1.78.0 x86_64-pc-windows-gnu release",
+    "flags":  "target-cpu=native; self-contained rust-lld",
+    "frequency_affinity_locked":  false,
+    "cpu_reset_allocation_included":  false,
+    "cpu_trials_per_case":  8,
+    "minimum_timed_ns_per_trial":  50000000,
+    "fpga_nominal_clock_hz":  50000000,
+    "fpga_clock_calibrated":  false,
+    "scope":  "Separate warm-memory CPU and internally fed FPGA component measurements"
+}

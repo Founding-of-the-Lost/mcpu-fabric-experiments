@@ -1,0 +1,32 @@
+[
+  {
+    "name": "wrong_next_row",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "ignore_window",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "prefetch_synthetic",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "stale_capture",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "pipeline_disabled",
+    "detected": true,
+    "returncode": 1
+  },
+  {
+    "name": "read_overwrites_pending_q",
+    "detected": true,
+    "returncode": 1
+  }
+]

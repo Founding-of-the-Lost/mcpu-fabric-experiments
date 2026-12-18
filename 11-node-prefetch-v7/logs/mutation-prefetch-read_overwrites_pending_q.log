@@ -1,0 +1,2 @@
+FATAL: /opt/mcpu-prefetch-v7/tests/tb_prefetch_stop.sv:18: oracle mismatch command=169
+       Time: 241680000  Scope: tb_prefetch_stop

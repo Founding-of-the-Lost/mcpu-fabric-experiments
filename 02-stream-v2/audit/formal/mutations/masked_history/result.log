@@ -1,0 +1,10 @@
+##   0:00:00  Solver: z3
+##   0:00:00  Checking assertions in step 0..
+##   0:00:00  Checking assertions in step 1..
+##   0:00:00  Checking assertions in step 2..
+##   0:00:03  Checking assertions in step 3..
+##   0:00:13  BMC failed!
+##   0:00:13  Value for anyconst mcpu_bank.f_address (masked_history.v:36.36-36.45): 0
+##   0:00:13  Assert failed in mcpu_bank: masked_history.v:47.35-47.96 ($assert$masked_history.v:47$365)
+##   0:00:13  Writing trace to VCD file: masked_history/counterexample.vcd
+##   0:00:13  Status: FAILED

@@ -1,0 +1,201 @@
+{
+  "candidate": 11,
+  "verified_utc": "2026-10-28T19:38:06.634378+00:00",
+  "scope": "Preprogram gates only; no physical result",
+  "clocks": {
+    "engine.clk": {
+      "achieved": 50.65,
+      "constraint": 50.0
+    }
+  },
+  "files": {
+    "rtl/fabric_engine.v": "96d51bfbc372d44a036d76aba01041e2b342853e555ddf4abe0eba7a509c375b",
+    "rtl/bank_top.v": "e3c083c552608699c2526367bdec26122bafa91e1ebd8fbc5a3c88bc76b0c081",
+    "rtl/mcpu_uart.v": "d6aa413a5716a286811127d61269ae12adfe166b500a5003150834c7eddad096",
+    "openxc7.xdc": "ec3868aa4288046bbf5fcaf8c3c86da4be0d53923c229039100ea7be3c182f8e",
+    "bank.json": "18db64f4457f6cce7aa5d06215532bcf8aba908f99e63f07e0525a216441d21a",
+    "bank.fasm": "d109c2af69e382b6890343b848dbcdc910f40aff04a5acf76ee750017d3c9e63",
+    "routing.json": "e6437258023321880b7a57bafe4b0550e8cc9bed8d22553ee15a87932308c568",
+    "artifacts/mcpu_banked.bit": "4e6f30bc4d99197d231fc1b78d8afa2c5a25b0feae33d018a9e608731873e44f",
+    "windows/artifacts/mcpu-node-fabric.exe": "5edba1804678fd0889e68f240cc7e7c0043cd88f09645d68efc45642e5413af3",
+    "windows/artifacts/contexts.exe": "1bd905b62aeba5f80cfdff73a5488c86a19119d8db7ee5c2a38db606548caaa4",
+    "windows/artifacts/lossless.exe": "ed7f487a51ae4ca7a4fca219c007ef76b68899536474a3f6e6f1008dcb7b4778",
+    "windows/artifacts/memory-self-test.exe": "013e8eb5e13e9968070c1f0cd3a11ebe0126dcd6d60d33602a33d312dc40254a"
+  },
+  "simulations": {
+    "icarus/memory_self_test": {
+      "sha256": "04f1d21ec0fe15108e16d57d8e4e33c89d3d78ebb450e221b2f755c911313352",
+      "marker": "ALL_MEMORY_SELF_TEST_PASS",
+      "receipt_sha256": "b91c48f7c982d8d77e35e9a334f8c35ee88c46b96f46435a49a3495ec05e0690"
+    },
+    "icarus/memory": {
+      "sha256": "e444db132a202fb508d01394bf58ff1f8f4a74535aaeab40a75819a42602b458",
+      "marker": "ALL_FABRIC_MEMORY_PASS",
+      "receipt_sha256": "0b7dfb43908bae9f56a26fd610dbaba88e93334b226b066165c89f48a055c08c"
+    },
+    "icarus/context_fill": {
+      "sha256": "2c870539852bcbe074967da15d0e6e63628a21be11dba800b249f6e066c40ecd",
+      "marker": "ALL_CONTEXT_FILL_PASS",
+      "receipt_sha256": "ae04f740c6bc0e9cd53df6ffee7ea6e7430e85dba5774d38ccba5a9339f2867b"
+    },
+    "icarus/prefetch": {
+      "sha256": "8e4ef0ee96cc06de9e68c17cd992355d133e1130fe0f55fe3183b4b2a7dcdfa9",
+      "marker": "ALL_PREFETCH_DIFFERENTIAL_PASS",
+      "receipt_sha256": "b2a3fd7e192de2937e971b6498bd58f199bb6c1d5a9745ff4fc57a6bfd77bacd"
+    },
+    "icarus/context_notify": {
+      "sha256": "23b35e84ce903324ea9af86924610bc405bd12a5761027dc18201cd08269b603",
+      "marker": "ALL_CONTEXT_NOTIFICATION_PASS",
+      "receipt_sha256": "c51e805219a28a93626199684219436683ddae7a82aae239f6fbd2548bc7d754"
+    },
+    "icarus/resume": {
+      "sha256": "bb373efff576fac16b156415ea8c04bf39b3562282318aa44729043d33ddff0b",
+      "marker": "ALL_RESUME_PASS",
+      "receipt_sha256": "7ca3e95f5232399b64c1ce661dd8df236e9abc15c391ce0ff8e7fe13fb647b65"
+    },
+    "icarus/legacy": {
+      "sha256": "14f7b6b46992955413dd810a41aa2a5aa218bedaa13fac8e91777926cfab8bdb",
+      "marker": "ALL_LEGACY_PASS",
+      "receipt_sha256": "fe0460ed7190a13fbd080c2c1a9bc57dd966e92b93c1f8f52eb8ebbe445d71f8"
+    },
+    "icarus/transport": {
+      "sha256": "2a301010b4a9ed1af68d028dd0939d677ac81e5310261214645ea5058798aec2",
+      "marker": "ALL_NODE_UART_PASS",
+      "receipt_sha256": "64bb112773b3f07051b5d7a111f98c21dc73c0a384b3ee70912540150f1ddc89"
+    },
+    "icarus/bounded": {
+      "sha256": "1a01722536d8af10b2ca915e54909825987b301c0615d240366f7ed5e19314d8",
+      "marker": "ALL_BOUNDED_BENCHMARK_PASS",
+      "receipt_sha256": "bbcc461e27d407710a187fb96979bceeb09344ce9537e75894d0322101767ccb"
+    },
+    "icarus/context_stress": {
+      "sha256": "da1b946c0107b56d4430615b8c580ce3b650edfdf0ca6e1b57f6d55c74dbdc81",
+      "marker": "ALL_CONTEXT_STRESS_PASS",
+      "receipt_sha256": "da748c49cb5f7b7fe7ad2a39a85e7eb2ac949bdb3a946a040af5b4c4dc73d494"
+    },
+    "icarus/context_routing": {
+      "sha256": "d2339cdde6aa3064c108f4238a0abcf46839ae3f9694f2d35af4f0db00381863",
+      "marker": "ALL_CONTEXT_ROUTING_PASS",
+      "receipt_sha256": "efb83535bf9ac8c753184592b99dcd59897a5cb707fab932463e8ff60af5a24f"
+    },
+    "icarus/safety": {
+      "sha256": "8414b3d245bcc8386589c88c07ff83fbf3f5d6fe5f8664962a633929ffa3252f",
+      "marker": "ALL_SAFETY_PASS",
+      "receipt_sha256": "a4503e20d3a08a657fe4eef8bff5b56fd9138aaf0c57c0a7c0b0f7479ec90273"
+    },
+    "icarus/prefetch_stop": {
+      "sha256": "98e2d35bf79dc9d1b98a7a46ae7893b5ee0fe4c971da7777d7032d865fcb4562",
+      "marker": "ALL_PREFETCH_STOP_SAFETY_PASS",
+      "receipt_sha256": "f33cac29dce02796cc7f524b29834b0b3bde3ef5b70d9b0fe26ce864131e8a59"
+    },
+    "icarus/stress": {
+      "sha256": "0a7208dff6fb0a578817af4a505f65e808cfda0cf8a1e2a599261967881139a5",
+      "marker": "ALL_NODE_STRESS_PASS",
+      "receipt_sha256": "ee89d07b57aa8af643cc6d041e0e4672bbc754da213e0ce40d1cc7d3ae98e924"
+    },
+    "icarus/contexts": {
+      "sha256": "edba63ba10b9e1c6e785b5009d5f9f440f08401854236e9e85519de610f2840b",
+      "marker": "ALL_CONTEXT_FIXTURES_PASS",
+      "receipt_sha256": "9bdbbb4bf4035920132306a63cf4c8d24e1b562a85cc6e8c397b9833ef1e2192"
+    },
+    "icarus/context_bounded": {
+      "sha256": "2806c34e396748b5c03e630f31f90ae0b42d84335696513826d9a00bd15ec73e",
+      "marker": "ALL_CONTEXT_BOUNDED_PASS",
+      "receipt_sha256": "0abe281badd94102068782882cde8d06cd6231af12e5146551305b971a8b2603"
+    },
+    "icarus/nodes": {
+      "sha256": "9ea81bcd2653f6e6759f86085b379b5c6db5964729afbb78f1b45e50ec69d6a9",
+      "marker": "ALL_NODE_FIXTURES_PASS",
+      "receipt_sha256": "118b1f2784b27fa0d8d35384dd98e529b6519cf1e72ad543f3645ec566af35e3"
+    },
+    "icarus/counter_transition": {
+      "sha256": "be998477611a374aede10475ffe6d3bc8203965c508b599917039e1cc24d72a7",
+      "marker": "ALL_COUNTER_TRANSITION_PASS",
+      "receipt_sha256": "3940c8c646010ed7d3d8f43a025a7df345117257bdd4c10855c483532e28df97"
+    },
+    "icarus/context_adversarial": {
+      "sha256": "5bfa1e3a8f7e6b1340f8b6049be44546432f140a37097c43d953ddee611559ce",
+      "marker": "ALL_CONTEXT_ADVERSARIAL_PASS",
+      "receipt_sha256": "65a311d927fbc9fdb50c1c3760e89efaaf49d260ab2685099d96225f764ab520"
+    },
+    "icarus/routing": {
+      "sha256": "47df8a61a5e2799754ca5dde402eb9ea4baf491fb5cc4f98c2a55402c8112581",
+      "marker": "ALL_ROUTING_SWEEP_PASS",
+      "receipt_sha256": "5e19bdac4617586ac7266c807d324ef7511fb72a7985dc8d4ed9eb236b006032"
+    },
+    "icarus/prefetch_stress": {
+      "sha256": "f91dd49c5da9063a0a66747d56c6b067fd5b3af10ea8ea0a3f762b70635ef261",
+      "marker": "ALL_PREFETCH_STRESS_PASS",
+      "receipt_sha256": "6f126cd70ee5b29bf28c046a76c37d0537dfb954dcd0561a11092c516b547cf2"
+    },
+    "xsim/nodes": {
+      "sha256": "ed7264fca39b683dbe75e716df299b5aefea12f00bed649829bde5358ac3118f",
+      "marker": "ALL_NODE_FIXTURES_PASS",
+      "clock_assertions": 92
+    },
+    "xsim/legacy": {
+      "sha256": "dd4f5cf405d0864b5abe1b0595c83d9865eb723c414883877623aecd1455197d",
+      "marker": "ALL_LEGACY_PASS",
+      "clock_assertions": 92
+    },
+    "xsim/benchmark": {
+      "sha256": "bbcf387c7a314bef182e8a64be729e5f56b8a3e6b563c44dabc994247bbd4726",
+      "marker": "ALL_BENCHMARK_PASS",
+      "clock_assertions": 190
+    },
+    "xsim/safety": {
+      "sha256": "1a86b8c6d05f315a2f1c3d8215d013b71acd6c2a50f2733ecc96e9d3113173aa",
+      "marker": "ALL_SAFETY_PASS",
+      "clock_assertions": 13
+    },
+    "xsim/contexts": {
+      "sha256": "33b9f80505f4e050fe55c8b7ec193e1119758c8059a6718819db972ba58209ea",
+      "marker": "ALL_CONTEXT_FIXTURES_PASS",
+      "clock_assertions": 29
+    },
+    "xsim/context_adversarial": {
+      "sha256": "39f44057bf2ebda019655ac081d3676998e4cc37a45220ed389ee1b11620ea23",
+      "marker": "ALL_CONTEXT_ADVERSARIAL_PASS",
+      "clock_assertions": 30
+    },
+    "xsim/context_bench": {
+      "sha256": "9ac13b565e9e064d9d8b7de3d5ea40eea3d9059590c305d7dbc28c18fc3b40ac",
+      "marker": "ALL_CONTEXT_BENCH_PASS",
+      "clock_assertions": 160
+    },
+    "xsim/context_stress": {
+      "sha256": "2195d8c1eaca21f18b7686e4388f4508f3b83e16108a019e3ab6348b89279513",
+      "marker": "ALL_CONTEXT_STRESS_PASS",
+      "clock_assertions": 2
+    },
+    "xsim/context_fill": {
+      "sha256": "032085a7003cb49cc0b5db443ee4596c793b7fac9c9b4a5282c9ba983a97c6c1",
+      "marker": "ALL_CONTEXT_FILL_PASS",
+      "clock_assertions": 0
+    },
+    "xsim/context_routing": {
+      "sha256": "7013dc58ba632844cc2e5c82cf98c02381b46c76ec6f39fae66dde0b79a84fe5",
+      "marker": "ALL_CONTEXT_ROUTING_PASS",
+      "clock_assertions": 476
+    },
+    "xsim/context_notify": {
+      "sha256": "718e20dd417e57376311e9c5d70cfe483f8fad9267726e32fa55e4e6352b2ff9",
+      "marker": "ALL_CONTEXT_NOTIFICATION_PASS",
+      "clock_assertions": 15
+    },
+    "xsim/memory_self_test": {
+      "sha256": "4f28d0e7b29d4259930c257ab5e5a783e71df6a205c61d2e765871d447383b6d",
+      "marker": "ALL_MEMORY_SELF_TEST_PASS",
+      "clock_assertions": 40
+    },
+    "xsim/counter_transition": {
+      "sha256": "e3fd5ced5ed759f936ad3e89d99f1ada610e4bd170315113d6ba7c4d7b1820af",
+      "marker": "ALL_COUNTER_TRANSITION_PASS",
+      "clock_assertions": 0
+    }
+  },
+  "mutants_detected": 23,
+  "gate_source_sha256": "08913071d7ab408953be723fd00ae11bb204c45ab58c2bc7bf0d43a5dd859a0f",
+  "experimental_inputs_sha256": "fdce024da32144854cb12dcb8f54581a25cb00823488345c26a05ea18077fc66",
+  "deployment_inputs_sha256": "700aae5c6f59be7634fc1221a74fcaad3f86c2b939ab995904b425fc16032df4"
+}

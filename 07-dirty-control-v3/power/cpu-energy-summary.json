@@ -1,0 +1,76 @@
+{
+  "scope": "Software-exposed RAPL_Package0_PKG telemetry; not wall/board or per-thread power",
+  "measured_host_sha256": "3d89419ee2788c2b4dd93ce932fe7c127325ca2b32cd74d723707d6fa9b1baf7",
+  "load_package_watts_min": 4.182913174937392,
+  "load_package_watts_max": 5.596229109545962,
+  "idle_package_watts_min": 2.9883348862531305,
+  "idle_package_watts_max": 4.361165536346155,
+  "rows": [
+    {
+      "trial": 1,
+      "scenario": "dense",
+      "jobs": 87154,
+      "wall_seconds": 10.1512786,
+      "package_joules": 42.4619169984,
+      "package_watts": 4.182913174937392,
+      "bracketing_idle_watts": 3.8744004484281156,
+      "total_package_mj_per_job": 0.48720560156045617,
+      "baseline_subtracted_mj_per_job": 0.03593407805082117
+    },
+    {
+      "trial": 1,
+      "scenario": "zero",
+      "jobs": 355265,
+      "wall_seconds": 10.0181858,
+      "package_joules": 56.0640629988,
+      "package_watts": 5.596229109545962,
+      "bracketing_idle_watts": 4.074863750685091,
+      "total_package_mj_per_job": 0.1578091368381349,
+      "baseline_subtracted_mj_per_job": 0.04290127323195891
+    },
+    {
+      "trial": 1,
+      "scenario": "updates",
+      "jobs": 362886,
+      "wall_seconds": 10.0189982,
+      "package_joules": 43.9822199988,
+      "package_watts": 4.389882014231722,
+      "bracketing_idle_watts": 3.4802252490996444,
+      "total_package_mj_per_job": 0.1212012036804947,
+      "baseline_subtracted_mj_per_job": 0.02511491072258535
+    },
+    {
+      "trial": 2,
+      "scenario": "dense",
+      "jobs": 86296,
+      "wall_seconds": 10.022170599999999,
+      "package_joules": 46.7032470012,
+      "package_watts": 4.659993215561507,
+      "bracketing_idle_watts": 3.2342740526405844,
+      "total_package_mj_per_job": 0.5411982826689533,
+      "baseline_subtracted_mj_per_job": 0.16557894547235885
+    },
+    {
+      "trial": 2,
+      "scenario": "zero",
+      "jobs": 350873,
+      "wall_seconds": 10.0159498,
+      "package_joules": 45.1198700028,
+      "package_watts": 4.5048019312956225,
+      "bracketing_idle_watts": 3.336258675883109,
+      "total_package_mj_per_job": 0.12859316619631606,
+      "baseline_subtracted_mj_per_job": 0.033356999784367306
+    },
+    {
+      "trial": 2,
+      "scenario": "updates",
+      "jobs": 398730,
+      "wall_seconds": 10.017502799999999,
+      "package_joules": 54.3656400012,
+      "package_watts": 5.427065116587739,
+      "bracketing_idle_watts": 3.5216832280141217,
+      "total_package_mj_per_job": 0.13634700173350386,
+      "baseline_subtracted_mj_per_job": 0.04786990796743536
+    }
+  ]
+}

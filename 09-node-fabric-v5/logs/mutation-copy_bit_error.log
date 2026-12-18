@@ -1,0 +1,16 @@
+TICK_CLOCK_PASS command=291 ticks=1 clocks=9
+TICK_CLOCK_PASS command=293 ticks=3 clocks=21
+DIFF command=294 op=8 byte=55 actual=fe expected=ff
+DIFF command=294 op=8 byte=59 actual=6d expected=6c
+DIFF command=294 op=8 byte=63 actual=d8 expected=d9
+DIFF command=294 op=8 byte=67 actual=47 expected=46
+DIFF command=294 op=8 byte=71 actual=b2 expected=b3
+DIFF command=294 op=8 byte=75 actual=21 expected=20
+DIFF command=294 op=8 byte=79 actual=8c expected=8d
+DIFF command=294 op=8 byte=83 actual=fb expected=fa
+DIFF command=294 op=8 byte=87 actual=66 expected=67
+DIFF command=294 op=8 byte=91 actual=d5 expected=d4
+DIFF command=294 op=8 byte=95 actual=40 expected=41
+DIFF command=294 op=8 byte=99 actual=af expected=ae
+FATAL: /opt/mcpu-node-v5-final/tests/tb_nodes.sv:20: mismatch fields=16
+       Time: 111100000  Scope: tb_nodes

@@ -1,0 +1,6 @@
+TICK_CLOCK_PASS command=3 ticks=18 clocks=75
+DIFF command=8 op=7 byte=123 actual=05 expected=61
+DIFF command=8 op=7 byte=141 actual=01 expected=20
+DIFF command=8 op=7 byte=143 actual=1f expected=00
+FATAL: /opt/mcpu-context-v8-candidate11/tests/tb_safety.sv:20: mismatch fields=3
+       Time: 125120000  Scope: tb_safety

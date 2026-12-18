@@ -1,0 +1,2 @@
+ALL_LANE_MEMORY_PASS banks=32 words_per_bank=2048 patterned_writes=131072 raw_read_checks=131072
+tb_lanes.sv:24: $finish called at 368660000 (1ps)

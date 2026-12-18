@@ -1,0 +1,49 @@
+# Hidden changing state must prevent quiescence even with no publication.
+node 0 4 32 48 1 0xffffffff 1
+commit
+tick 18 0 0 0 0
+readnode 0
+reset
+# The logical source cursor still advances when no memory bank is active.
+node 0 1 48 48 1 0xffffffff 0
+commit
+tick 32 0 1 0 0
+readnode 0
+reset
+# Always-triggered unchanged values must still publish every tick.
+node 0 1 48 48 13 0xffffffff 0
+commit
+tick 64 0 0 0 0
+drain
+reset
+# Future memory rows can differ after a long initial unchanged stretch.
+node 0 1 0 48 3 0xffffffff 0
+memory 0 17 123
+commit
+tick 32 0 1 0 0
+drain
+reset
+# A read of a different RAM row must not corrupt the retained source cache.
+node 0 1 0 48 3 0xffffffff 0
+memory 0 0 7
+memory 0 1 99
+commit
+tick 100 0 0 0 0
+drain
+memory 1 100 66
+tick 10 0 0 0 0
+drain
+# Synthetic held values must not be reused as RAM values.
+tick 8 6 0 1234 0
+tick 10 0 0 0 0
+drain
+# An ordinary RAM write must wake a settled network.
+memory 0 0 77
+tick 100 0 0 0 0
+drain
+# Reconfiguration must wake a settled network and honor the new function.
+node 0 9 0 48 3 0xffffffff 50
+commit
+tick 100 0 0 0 0
+drain
+query

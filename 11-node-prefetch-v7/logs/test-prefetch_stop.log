@@ -1,0 +1,2 @@
+ALL_PREFETCH_STOP_SAFETY_PASS commands=259 runs=8 reads=109 fast=467 baseline=677
+tests/tb_prefetch_stop.sv:33: $finish called at 269200000 (1ps)

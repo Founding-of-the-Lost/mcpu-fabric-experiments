@@ -1,0 +1,7 @@
+FAULT_TRIAL_PASS expected_bad=0 errors=0
+FAULT_TRIAL_PASS expected_bad=1 errors=1
+FAULT_TRIAL_PASS expected_bad=1 errors=1
+FAULT_TRIAL_PASS expected_bad=1 errors=1
+FAULT_TRIAL_PASS expected_bad=0 errors=0
+ALL_FAULT_TESTS_PASS
+../tests/tb_faults.sv:16: $finish called at 312640000 (1ps)

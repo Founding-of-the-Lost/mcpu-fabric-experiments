@@ -1,0 +1,5 @@
+TICK_CLOCK_PASS command=149 ticks=64 clocks=71
+DIFF command=151 op=12 byte=119 actual=00 expected=25
+DIFF command=151 op=12 byte=120 actual=00 expected=15
+FATAL: /opt/mcpu-context-v8-candidate11/tests/tb_contexts.sv:26: mismatch fields=2
+       Time: 182460000  Scope: tb_contexts

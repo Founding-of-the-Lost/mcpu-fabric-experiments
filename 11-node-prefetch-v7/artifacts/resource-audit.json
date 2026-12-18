@@ -1,0 +1,307 @@
+{
+  "primitives": {
+    "LUT5": 17348,
+    "LUT6": 5867,
+    "LUT2": 3811,
+    "LUT4": 6455,
+    "LUT3": 2835,
+    "INV": 121,
+    "CARRY4": 1227,
+    "BUFG": 1,
+    "FDRE": 7995,
+    "FDSE": 1211,
+    "DSP48E1": 1,
+    "IBUF": 2,
+    "OBUF": 1,
+    "$scopeinfo": 3,
+    "RAMB36E1": 32,
+    "RAM32M": 99
+  },
+  "registers": 9206,
+  "luts": 36316,
+  "ram_read_ports": [
+    {
+      "cell": "engine.banks[0].memory.0.0",
+      "read_enable": [
+        44363
+      ]
+    },
+    {
+      "cell": "engine.banks[10].memory.0.0",
+      "read_enable": [
+        44462
+      ]
+    },
+    {
+      "cell": "engine.banks[11].memory.0.0",
+      "read_enable": [
+        44431
+      ]
+    },
+    {
+      "cell": "engine.banks[12].memory.0.0",
+      "read_enable": [
+        44433
+      ]
+    },
+    {
+      "cell": "engine.banks[13].memory.0.0",
+      "read_enable": [
+        44464
+      ]
+    },
+    {
+      "cell": "engine.banks[14].memory.0.0",
+      "read_enable": [
+        44458
+      ]
+    },
+    {
+      "cell": "engine.banks[15].memory.0.0",
+      "read_enable": [
+        44423
+      ]
+    },
+    {
+      "cell": "engine.banks[16].memory.0.0",
+      "read_enable": [
+        44422
+      ]
+    },
+    {
+      "cell": "engine.banks[17].memory.0.0",
+      "read_enable": [
+        44428
+      ]
+    },
+    {
+      "cell": "engine.banks[18].memory.0.0",
+      "read_enable": [
+        44426
+      ]
+    },
+    {
+      "cell": "engine.banks[19].memory.0.0",
+      "read_enable": [
+        44478
+      ]
+    },
+    {
+      "cell": "engine.banks[1].memory.0.0",
+      "read_enable": [
+        44475
+      ]
+    },
+    {
+      "cell": "engine.banks[20].memory.0.0",
+      "read_enable": [
+        44481
+      ]
+    },
+    {
+      "cell": "engine.banks[21].memory.0.0",
+      "read_enable": [
+        44470
+      ]
+    },
+    {
+      "cell": "engine.banks[22].memory.0.0",
+      "read_enable": [
+        44466
+      ]
+    },
+    {
+      "cell": "engine.banks[23].memory.0.0",
+      "read_enable": [
+        44472
+      ]
+    },
+    {
+      "cell": "engine.banks[24].memory.0.0",
+      "read_enable": [
+        44358
+      ]
+    },
+    {
+      "cell": "engine.banks[25].memory.0.0",
+      "read_enable": [
+        44364
+      ]
+    },
+    {
+      "cell": "engine.banks[26].memory.0.0",
+      "read_enable": [
+        44350
+      ]
+    },
+    {
+      "cell": "engine.banks[27].memory.0.0",
+      "read_enable": [
+        44352
+      ]
+    },
+    {
+      "cell": "engine.banks[28].memory.0.0",
+      "read_enable": [
+        44411
+      ]
+    },
+    {
+      "cell": "engine.banks[29].memory.0.0",
+      "read_enable": [
+        44410
+      ]
+    },
+    {
+      "cell": "engine.banks[2].memory.0.0",
+      "read_enable": [
+        44415
+      ]
+    },
+    {
+      "cell": "engine.banks[30].memory.0.0",
+      "read_enable": [
+        44371
+      ]
+    },
+    {
+      "cell": "engine.banks[31].memory.0.0",
+      "read_enable": [
+        44407
+      ]
+    },
+    {
+      "cell": "engine.banks[3].memory.0.0",
+      "read_enable": [
+        44390
+      ]
+    },
+    {
+      "cell": "engine.banks[4].memory.0.0",
+      "read_enable": [
+        44413
+      ]
+    },
+    {
+      "cell": "engine.banks[5].memory.0.0",
+      "read_enable": [
+        44480
+      ]
+    },
+    {
+      "cell": "engine.banks[6].memory.0.0",
+      "read_enable": [
+        44465
+      ]
+    },
+    {
+      "cell": "engine.banks[7].memory.0.0",
+      "read_enable": [
+        44421
+      ]
+    },
+    {
+      "cell": "engine.banks[8].memory.0.0",
+      "read_enable": [
+        44483
+      ]
+    },
+    {
+      "cell": "engine.banks[9].memory.0.0",
+      "read_enable": [
+        44469
+      ]
+    }
+  ],
+  "node_candidate_enables": [
+    {
+      "node": 0,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 1,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 2,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 3,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 4,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 5,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 6,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 7,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 8,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 9,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 10,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 11,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 12,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 13,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 14,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    },
+    {
+      "node": 15,
+      "register_bits": 32,
+      "dynamic_capture_enables": true
+    }
+  ],
+  "clock_domains": 1,
+  "ports": [
+    "clk50",
+    "uart_rx",
+    "uart_tx"
+  ],
+  "routing_warnings": 0,
+  "unclassified_warnings": [],
+  "scope": "Mapped counts and enables only; not routed slice occupancy or watts"
+}

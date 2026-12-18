@@ -1,0 +1,12 @@
+{
+    "energy_help":  "The Energy counter measures the total energy consumed on the metered channel in picowatt-hours.",
+    "power_help":  "The Power counter measures average power over each sampling interval in milliwatts.",
+    "raw_before_pwh":  329313568778055,
+    "raw_after_pwh":  329317513393888,
+    "seconds":  2.0070992,
+    "energy_delta_watts":  7.0751943893954019,
+    "performance_counter_watts":  7.0613212890625,
+    "relative_difference":  0.0019646606867174715,
+    "background_router_active":  true,
+    "scope":  "unit/counter-consistency check, not isolated workload energy"
+}

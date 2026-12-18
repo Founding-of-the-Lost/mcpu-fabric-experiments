@@ -1,0 +1,6 @@
+﻿{
+    "Name":  "Intel(R) Core(TM) i7-14700",
+    "NumberOfCores":  20,
+    "NumberOfLogicalProcessors":  28,
+    "MaxClockSpeed":  2100
+}

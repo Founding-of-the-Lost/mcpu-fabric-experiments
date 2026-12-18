@@ -1,0 +1,8 @@
+{
+  "status": "V6_PRESERVATION_PASS",
+  "utc": "2026-10-28T01:05:14.550326+00:00",
+  "files": 225,
+  "backup": "\\\\<NAS>\\share\\FPGA\\backups\\before-prefetch-v7-20261027-192217\\node-speed-v6",
+  "original": "\\\\<NAS>\\share\\FPGA\\node-speed-v6",
+  "baseline_model_and_library_unchanged": true
+}

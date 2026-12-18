@@ -1,0 +1,27 @@
+[
+  {
+    "name": "heldout-independent",
+    "start": 0,
+    "count": 1797
+  },
+  {
+    "name": "identical-repeat",
+    "start": 1797,
+    "count": 128
+  },
+  {
+    "name": "single-pixel-changes",
+    "start": 1925,
+    "count": 256
+  },
+  {
+    "name": "progressive-drawing",
+    "start": 2181,
+    "count": 520
+  },
+  {
+    "name": "extreme-transitions",
+    "start": 2701,
+    "count": 4
+  }
+]

@@ -1,0 +1,20 @@
+{
+    "status":  "superseded-on-device-by-stream-v2",
+    "programmed":  false,
+    "date":  "2026-10-26",
+    "bitstream":  "mcpu_uart.bit",
+    "sha256":  "b2b23e593b9dbb16639e1a9f0163ed6629da300779b1853614066d527b9f635b",
+    "size_bytes":  11443715,
+    "database_part":  "xc7k325tffg676-1",
+    "board_vendor_part":  "XC7K325T-2FFG676I",
+    "target_mhz":  50,
+    "tool_estimated_fmax_mhz":  57.92,
+    "transport":  "UART 115200 8N1",
+    "jtag_target":  "Digilent/XXXXXXXXXXXX",
+    "hardware_validated":  true,
+    "timing_signoff":  "nextpnr estimate only",
+    "db_revision":  "a8fd3f462b6af16775babe5f938d257fc7e2a097",
+    "metadata_revision":  "0acd2cf0361009c24efee6af9851a92ae9afc0e7",
+    "hardware_validation_scope":  "Synthetic UART counter test: bypass/filter/zero-mask at shift10; not application correctness, CPU speedup or energy validation",
+    "current_device_design":  "../stream-v2/artifacts/mcpu_stream.bit"
+}

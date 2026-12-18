@@ -1,0 +1,22 @@
+[
+    {
+        "mutation":  "first_publication",
+        "expected_assertion_failure_observed":  true
+    },
+    {
+        "mutation":  "masked_history",
+        "expected_assertion_failure_observed":  true
+    },
+    {
+        "mutation":  "stall_overwrite",
+        "expected_assertion_failure_observed":  true
+    },
+    {
+        "mutation":  "ignored_high_bit",
+        "expected_assertion_failure_observed":  true
+    },
+    {
+        "mutation":  "ignored_reset",
+        "expected_assertion_failure_observed":  true
+    }
+]

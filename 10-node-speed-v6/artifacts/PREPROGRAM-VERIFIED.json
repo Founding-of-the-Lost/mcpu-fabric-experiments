@@ -1,0 +1,19 @@
+{
+  "status": "PREPROGRAM_PASS",
+  "timing": {
+    "engine.clk": {
+      "achieved": 53.61,
+      "constraint": 50.0
+    }
+  },
+  "unsafe_mutations_detected": 6,
+  "bitstream_sha256": "636bb7abc4fd6c27bae2a5730faac54d854b3a4a072867726cba1fc8f8c0a99e",
+  "host_sha256": "29ba4f1246e157d6d45af346b94f5479496427556a76f285fbb617832060a2ca",
+  "client_sha256": "cc1831d106bc819b1471484be71444492d0361d7b3a2bcbec985ca83401a2b0d",
+  "rtl_sha256": {
+    "bank_top.v": "96a4ea38d9ea3dbbc4aa4be683b489eb4492027a367869a942116f999bbe92be",
+    "fabric_engine.v": "58202b39e6fbaa1e3de98a89e381c3103368eb5930c1e00877a3e3beddb2729e",
+    "mcpu_uart.v": "d6aa413a5716a286811127d61269ae12adfe166b500a5003150834c7eddad096"
+  },
+  "scope": "Simulation/timing/source binding only; physical measurements recorded separately"
+}
