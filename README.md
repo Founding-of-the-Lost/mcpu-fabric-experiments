@@ -66,4 +66,4 @@ Against a modern desktop CPU running a well-optimized version of the same job, t
 
 ## License
 
-License: not yet chosen.
+License: MIT, see `LICENSE`. Copyright (c) 2026 Founding-of-the-Lost. Third-party parts keep their own licenses: files adapted from LiteX/LitePCIe/LiteDRAM keep their BSD-2-Clause notices, and anything derived from the UCI handwritten-digits dataset stays under CC BY 4.0 with its attribution. No AMD/Xilinx files are included.
